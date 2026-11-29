@@ -184,7 +184,6 @@
     "provenance": {
       "date": "rfef_live",
       "identity": "rfef_baseline",
-      "secondary_crosscheck": "secondary",
       "stadium": "known_europa_home_venue",
       "status": "rfef_live",
       "time": "rfef_live"
@@ -210,7 +209,7 @@
     },
     "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2026-11-28",
-    "start_datetime": "2026-11-28T19:00:00+01:00",
+    "start_datetime": "2026-11-28T19:04:00+01:00",
     "status": "scheduled",
     "time_confirmed": true,
     "venue": "Nou Sardenya"
