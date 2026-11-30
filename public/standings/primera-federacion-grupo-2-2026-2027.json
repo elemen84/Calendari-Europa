@@ -1,7 +1,7 @@
 {
   "competition": "Primera Federación",
   "group": "Grupo 2",
-  "retrieved_at": "2026-11-29T14:27:04.053837+01:00",
+  "retrieved_at": "2026-11-30T16:32:27.611150+01:00",
   "rows": [
     {
       "drawn": 4,
@@ -65,11 +65,11 @@
     },
     {
       "drawn": 2,
-      "goal_difference": 5,
-      "goals_against": 11,
+      "goal_difference": 3,
+      "goals_against": 13,
       "goals_for": 16,
-      "lost": 4,
-      "played": 13,
+      "lost": 5,
+      "played": 14,
       "points": 23,
       "position": 6,
       "team": "Real Murcia CF",
@@ -101,26 +101,38 @@
     },
     {
       "drawn": 5,
+      "goal_difference": 1,
+      "goals_against": 15,
+      "goals_for": 16,
+      "lost": 4,
+      "played": 14,
+      "points": 20,
+      "position": 9,
+      "team": "Real Madrid Castilla",
+      "won": 5
+    },
+    {
+      "drawn": 5,
       "goal_difference": 3,
       "goals_against": 18,
       "goals_for": 21,
       "lost": 4,
       "played": 14,
       "points": 20,
-      "position": 9,
+      "position": 10,
       "team": "Antequera CF",
       "won": 5
     },
     {
       "drawn": 4,
-      "goal_difference": 1,
-      "goals_against": 15,
-      "goals_for": 16,
-      "lost": 4,
-      "played": 13,
+      "goal_difference": 3,
+      "goals_against": 16,
+      "goals_for": 19,
+      "lost": 5,
+      "played": 14,
       "points": 19,
-      "position": 10,
-      "team": "Real Madrid Castilla",
+      "position": 11,
+      "team": "UE Sant Andreu",
       "won": 5
     },
     {
@@ -131,7 +143,7 @@
       "lost": 4,
       "played": 14,
       "points": 18,
-      "position": 11,
+      "position": 12,
       "team": "SD Huesca",
       "won": 4
     },
@@ -143,8 +155,20 @@
       "lost": 5,
       "played": 14,
       "points": 17,
-      "position": 12,
+      "position": 13,
       "team": "Atlético Madrileño",
+      "won": 4
+    },
+    {
+      "drawn": 5,
+      "goal_difference": -2,
+      "goals_against": 20,
+      "goals_for": 18,
+      "lost": 5,
+      "played": 14,
+      "points": 17,
+      "position": 14,
+      "team": "Gimnàstic de Tarragona",
       "won": 4
     },
     {
@@ -155,33 +179,9 @@
       "lost": 7,
       "played": 14,
       "points": 17,
-      "position": 13,
+      "position": 15,
       "team": "Algeciras CF",
       "won": 5
-    },
-    {
-      "drawn": 4,
-      "goal_difference": 1,
-      "goals_against": 16,
-      "goals_for": 17,
-      "lost": 5,
-      "played": 13,
-      "points": 16,
-      "position": 14,
-      "team": "UE Sant Andreu",
-      "won": 4
-    },
-    {
-      "drawn": 4,
-      "goal_difference": -2,
-      "goals_against": 20,
-      "goals_for": 18,
-      "lost": 5,
-      "played": 13,
-      "points": 16,
-      "position": 15,
-      "team": "Gimnàstic de Tarragona",
-      "won": 4
     },
     {
       "drawn": 1,
@@ -220,25 +220,25 @@
       "won": 2
     },
     {
-      "drawn": 1,
+      "drawn": 2,
       "goal_difference": -10,
       "goals_against": 18,
       "goals_for": 8,
       "lost": 10,
-      "played": 13,
-      "points": 7,
+      "played": 14,
+      "points": 8,
       "position": 19,
       "team": "CF Rayo Majadahonda",
       "won": 2
     },
     {
-      "drawn": 4,
+      "drawn": 5,
       "goal_difference": -15,
       "goals_against": 20,
       "goals_for": 5,
       "lost": 8,
-      "played": 13,
-      "points": 7,
+      "played": 14,
+      "points": 8,
       "position": 20,
       "team": "CD Teruel",
       "won": 1

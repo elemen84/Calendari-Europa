@@ -7,8 +7,8 @@ X-WR-CALNAME:Calendari CE Europa 2026/2027
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:europa:20262027:1:441791bdb3802f0e@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:CE Europa - Real Jaén CF
 DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 1\nLocal: C
  E Europa\nVisitant: Real Jaén CF\nEstat: Finalitzat\nResultat: 0-3\nEstad
@@ -17,22 +17,22 @@ DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 1\nLocal: C
   PJ · 7 G · 6 E · 1 P · +14 DG\n\n3. AD Alcorcón — 25 pts\n   14 PJ
   · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Cartagena — 25 pts\n   14 PJ ·
   7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24 pts\n   14 PJ · 7 G ·
-  3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   13 PJ · 7 G ·
-  2 E · 4 P · +5 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ · 6 G · 4
+  3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   14 PJ · 7 G ·
+  2 E · 5 P · +3 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ · 6 G · 4
   E · 4 P · +0 DG\n\n8. Hércules de Alicante CF — 21 pts\n   14 PJ ·
-  6 G · 3 E · 5 P · -1 DG\n\n9. Antequera CF — 20 pts\n   14 PJ · 5 G
-  · 5 E · 4 P · +3 DG\n\n10. Real Madrid Castilla — 19 pts\n   13 PJ
-  · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Huesca — 18 pts\n   14 PJ · 4
-  G · 6 E · 4 P · -3 DG\n\n12. Atlético Madrileño — 17 pts\n   14 PJ
-  · 4 G · 5 E · 5 P · +0 DG\n\n13. Algeciras CF — 17 pts\n   14 PJ ·
-  5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant Andreu — 16 pts\n   13 PJ ·
-  4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic de Tarragona — 16 pts\n
-    13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Europa — 13 pts\n   14
+  6 G · 3 E · 5 P · -1 DG\n\n9. Real Madrid Castilla — 20 pts\n   14 P
+ J · 5 G · 5 E · 4 P · +1 DG\n\n10. Antequera CF — 20 pts\n   14 PJ
+  · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sant Andreu — 19 pts\n   14 PJ
+  · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Huesca — 18 pts\n   14 PJ · 4
+  G · 6 E · 4 P · -3 DG\n\n13. Atlético Madrileño — 17 pts\n   14 PJ
+  · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de Tarragona — 17 pts\n
+    14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15. Algeciras CF — 17 pts\n
+    14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europa — 13 pts\n   14
   PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 pts\n   14 PJ
   · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos CF — 11 p
  ts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majadahonda —
-  7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n20. CD Teruel — 7 p
- ts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcadores · ma
+  8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n20. CD Teruel — 8 p
+ ts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: RFEF Marcadores · ma
  rcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Nou Sardenya
@@ -41,8 +41,8 @@ DTEND;TZID=Europe/Madrid:20260830T213000
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:2:71dc85f0f23758af@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:AD Alcorcón - CE Europa
 DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 2\nLocal: A
  D Alcorcón\nVisitant: CE Europa\nEstat: Finalitzat\nResultat: 0-0\nEstadi
@@ -52,21 +52,21 @@ DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 2\nLocal: A
   — 25 pts\n   14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Cartagena
   — 25 pts\n   14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24
   pts\n   14 PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23
-  pts\n   13 PJ · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF — 22 p
+  pts\n   14 PJ · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF — 22 p
  ts\n   14 PJ · 6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Alicante CF
-  — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequera CF —
-  20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid Castill
- a — 19 pts\n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Huesca —
-  18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Madrileñ
- o — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algeciras CF
-  — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant Andreu
-  — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic de T
- arragona — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Euro
- pa — 13 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC
+  — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Madrid Cas
+ tilla — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. Antequera
+  CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sant Andr
+ eu — 19 pts\n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Huesca —
+  18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Madrileñ
+ o — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de
+  Tarragona — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15. Algec
+ iras CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europ
+ a — 13 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC
   — 12 pts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Tor
  remolinos CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF
-  Rayo Majadahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n2
- 0. CD Teruel — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: R
+  Rayo Majadahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n2
+ 0. CD Teruel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: R
  FEF Marcadores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Estadio Municipal Santo Domingo
@@ -75,8 +75,8 @@ DTEND;TZID=Europe/Madrid:20260906T203000
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:3:dff08ed7fe06f402@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:CE Europa - Hércules de Alicante CF
 DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 3\nLocal: C
  E Europa\nVisitant: Hércules de Alicante CF\nEstat: Finalitzat\nResultat:
@@ -85,23 +85,23 @@ DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 3\nLocal: C
  ts\n   14 PJ · 7 G · 6 E · 1 P · +14 DG\n\n3. AD Alcorcón — 25 pts
  \n   14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Cartagena — 25 pts\n
     14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24 pts\n   14 PJ
-  · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   13 PJ
-  · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ ·
+  · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   14 PJ
+  · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ ·
   6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Alicante CF — 21 pts\n
-    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequera CF — 20 pts\n   1
- 4 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid Castilla — 19 pts
- \n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Huesca — 18 pts\n   1
- 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Madrileño — 17 pts
- \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algeciras CF — 17 pts\n
-    14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant Andreu — 16 pts\n
-    13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic de Tarragona —
-  16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Europa — 13 p
- ts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 pts
- \n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos C
- F — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majad
- ahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n20. CD Terue
- l — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcado
- res · marcadores.rfef.es
+    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Madrid Castilla — 20 p
+ ts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. Antequera CF — 20 pts
+ \n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sant Andreu — 19 pts
+ \n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Huesca — 18 pts\n   1
+ 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Madrileño — 17 pts
+ \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de Tarragona
+  — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15. Algeciras CF
+  — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europa — 1
+ 3 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 p
+ ts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos
+  CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Maj
+ adahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n20. CD Ter
+ uel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: RFEF Marca
+ dores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Nou Sardenya
 DTSTART;TZID=Europe/Madrid:20260912T163000
@@ -109,8 +109,8 @@ DTEND;TZID=Europe/Madrid:20260912T184500
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:4:fed87921761a8b9e@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:Real Murcia CF - CE Europa
 DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 4\nLocal: R
  eal Murcia CF\nVisitant: CE Europa\nEstat: Finalitzat\nResultat: 2-1\nEsta
@@ -119,23 +119,23 @@ DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 4\nLocal: R
  ts\n   14 PJ · 7 G · 6 E · 1 P · +14 DG\n\n3. AD Alcorcón — 25 pts
  \n   14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Cartagena — 25 pts\n
     14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24 pts\n   14 PJ
-  · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   13 PJ
-  · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ ·
+  · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   14 PJ
+  · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ ·
   6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Alicante CF — 21 pts\n
-    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequera CF — 20 pts\n   1
- 4 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid Castilla — 19 pts
- \n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Huesca — 18 pts\n   1
- 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Madrileño — 17 pts
- \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algeciras CF — 17 pts\n
-    14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant Andreu — 16 pts\n
-    13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic de Tarragona —
-  16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Europa — 13 p
- ts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 pts
- \n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos C
- F — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majad
- ahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n20. CD Terue
- l — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcado
- res · marcadores.rfef.es
+    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Madrid Castilla — 20 p
+ ts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. Antequera CF — 20 pts
+ \n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sant Andreu — 19 pts
+ \n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Huesca — 18 pts\n   1
+ 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Madrileño — 17 pts
+ \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de Tarragona
+  — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15. Algeciras CF
+  — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europa — 1
+ 3 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 p
+ ts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos
+  CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Maj
+ adahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n20. CD Ter
+ uel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: RFEF Marca
+ dores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Estadio Nueva Condomina
 DTSTART;TZID=Europe/Madrid:20260919T163000
@@ -143,8 +143,8 @@ DTEND;TZID=Europe/Madrid:20260919T184500
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:5:e2b83cea7e43250f@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:CE Europa - CF Rayo Majadahonda
 DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 5\nLocal: C
  E Europa\nVisitant: CF Rayo Majadahonda\nEstat: Finalitzat\nResultat: 1-0
@@ -153,23 +153,23 @@ DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 5\nLocal: C
  \n   14 PJ · 7 G · 6 E · 1 P · +14 DG\n\n3. AD Alcorcón — 25 pts\n
     14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Cartagena — 25 pts\n
     14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24 pts\n   14 PJ
-  · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   13 PJ
-  · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ ·
+  · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   14 PJ
+  · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ ·
   6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Alicante CF — 21 pts\n
-    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequera CF — 20 pts\n   1
- 4 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid Castilla — 19 pts
- \n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Huesca — 18 pts\n   1
- 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Madrileño — 17 pts
- \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algeciras CF — 17 pts\n
-    14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant Andreu — 16 pts\n
-    13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic de Tarragona —
-  16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Europa — 13 p
- ts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 pts
- \n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos C
- F — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majad
- ahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n20. CD Terue
- l — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcado
- res · marcadores.rfef.es
+    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Madrid Castilla — 20 p
+ ts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. Antequera CF — 20 pts
+ \n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sant Andreu — 19 pts
+ \n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Huesca — 18 pts\n   1
+ 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Madrileño — 17 pts
+ \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de Tarragona
+  — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15. Algeciras CF
+  — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europa — 1
+ 3 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 p
+ ts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos
+  CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Maj
+ adahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n20. CD Ter
+ uel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: RFEF Marca
+ dores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Nou Sardenya
 DTSTART;TZID=Europe/Madrid:20260927T160000
@@ -177,8 +177,8 @@ DTEND;TZID=Europe/Madrid:20260927T181500
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:6:5079bd96dca885c7@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:SD Huesca - CE Europa
 DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 6\nLocal: S
  D Huesca\nVisitant: CE Europa\nEstat: Finalitzat\nResultat: 3-1\nEstadi: E
@@ -187,22 +187,22 @@ DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 6\nLocal: S
   PJ · 7 G · 6 E · 1 P · +14 DG\n\n3. AD Alcorcón — 25 pts\n   14 PJ
   · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Cartagena — 25 pts\n   14 PJ ·
   7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24 pts\n   14 PJ · 7 G ·
-  3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   13 PJ · 7 G ·
-  2 E · 4 P · +5 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ · 6 G · 4
+  3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   14 PJ · 7 G ·
+  2 E · 5 P · +3 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ · 6 G · 4
   E · 4 P · +0 DG\n\n8. Hércules de Alicante CF — 21 pts\n   14 PJ ·
-  6 G · 3 E · 5 P · -1 DG\n\n9. Antequera CF — 20 pts\n   14 PJ · 5 G
-  · 5 E · 4 P · +3 DG\n\n10. Real Madrid Castilla — 19 pts\n   13 PJ
-  · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Huesca — 18 pts\n   14 PJ · 4
-  G · 6 E · 4 P · -3 DG\n\n12. Atlético Madrileño — 17 pts\n   14 PJ
-  · 4 G · 5 E · 5 P · +0 DG\n\n13. Algeciras CF — 17 pts\n   14 PJ ·
-  5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant Andreu — 16 pts\n   13 PJ ·
-  4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic de Tarragona — 16 pts\n
-    13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Europa — 13 pts\n   14
+  6 G · 3 E · 5 P · -1 DG\n\n9. Real Madrid Castilla — 20 pts\n   14 P
+ J · 5 G · 5 E · 4 P · +1 DG\n\n10. Antequera CF — 20 pts\n   14 PJ
+  · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sant Andreu — 19 pts\n   14 PJ
+  · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Huesca — 18 pts\n   14 PJ · 4
+  G · 6 E · 4 P · -3 DG\n\n13. Atlético Madrileño — 17 pts\n   14 PJ
+  · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de Tarragona — 17 pts\n
+    14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15. Algeciras CF — 17 pts\n
+    14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europa — 13 pts\n   14
   PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 pts\n   14 PJ
   · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos CF — 11 p
  ts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majadahonda —
-  7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n20. CD Teruel — 7 p
- ts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcadores · ma
+  8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n20. CD Teruel — 8 p
+ ts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: RFEF Marcadores · ma
  rcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Estadio El Alcoraz
@@ -211,8 +211,8 @@ DTEND;TZID=Europe/Madrid:20261004T163000
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:7:d4b02bf2e524d417@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:CE Europa - Algeciras CF
 DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 7\nLocal: C
  E Europa\nVisitant: Algeciras CF\nEstat: Partit\nEstadi: Nou Sardenya\n\nC
@@ -221,22 +221,22 @@ DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 7\nLocal: C
   P · +14 DG\n\n3. AD Alcorcón — 25 pts\n   14 PJ · 6 G · 7 E · 1 P
   · +11 DG\n\n4. FC Cartagena — 25 pts\n   14 PJ · 7 G · 4 E · 3 P ·
   +8 DG\n\n5. UD Ibiza — 24 pts\n   14 PJ · 7 G · 3 E · 4 P · +10 DG
- \n\n6. Real Murcia CF — 23 pts\n   13 PJ · 7 G · 2 E · 4 P · +5 DG\n
+ \n\n6. Real Murcia CF — 23 pts\n   14 PJ · 7 G · 2 E · 5 P · +3 DG\n
  \n7. Real Jaén CF — 22 pts\n   14 PJ · 6 G · 4 E · 4 P · +0 DG\n\n8
  . Hércules de Alicante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1
-  DG\n\n9. Antequera CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG
- \n\n10. Real Madrid Castilla — 19 pts\n   13 PJ · 5 G · 4 E · 4 P ·
-  +1 DG\n\n11. SD Huesca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG
- \n\n12. Atlético Madrileño — 17 pts\n   14 PJ · 4 G · 5 E · 5 P ·
-  +0 DG\n\n13. Algeciras CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3
-  DG\n\n14. UE Sant Andreu — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · +1
-  DG\n\n15. Gimnàstic de Tarragona — 16 pts\n   13 PJ · 4 G · 4 E · 5
-  P · -2 DG\n\n16. CE Europa — 13 pts\n   14 PJ · 4 G · 1 E · 9 P ·
-  -14 DG\n\n17. Águilas FC — 12 pts\n   14 PJ · 2 G · 6 E · 6 P · -9
-  DG\n\n18. Juventud de Torremolinos CF — 11 pts\n   14 PJ · 2 G · 5 E
-  · 7 P · -11 DG\n\n19. CF Rayo Majadahonda — 7 pts\n   13 PJ · 2 G ·
-  1 E · 10 P · -10 DG\n\n20. CD Teruel — 7 pts\n   13 PJ · 1 G · 4 E
-  · 8 P · -15 DG\n\nFont: RFEF Marcadores · marcadores.rfef.es
+  DG\n\n9. Real Madrid Castilla — 20 pts\n   14 PJ · 5 G · 5 E · 4 P
+  · +1 DG\n\n10. Antequera CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P ·
+  +3 DG\n\n11. UE Sant Andreu — 19 pts\n   14 PJ · 5 G · 4 E · 5 P ·
+  +3 DG\n\n12. SD Huesca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG
+ \n\n13. Atlético Madrileño — 17 pts\n   14 PJ · 4 G · 5 E · 5 P ·
+  +0 DG\n\n14. Gimnàstic de Tarragona — 17 pts\n   14 PJ · 4 G · 5 E
+  · 5 P · -2 DG\n\n15. Algeciras CF — 17 pts\n   14 PJ · 5 G · 2 E ·
+  7 P · -3 DG\n\n16. CE Europa — 13 pts\n   14 PJ · 4 G · 1 E · 9 P
+  · -14 DG\n\n17. Águilas FC — 12 pts\n   14 PJ · 2 G · 6 E · 6 P ·
+  -9 DG\n\n18. Juventud de Torremolinos CF — 11 pts\n   14 PJ · 2 G · 5
+  E · 7 P · -11 DG\n\n19. CF Rayo Majadahonda — 8 pts\n   14 PJ · 2 G
+  · 2 E · 10 P · -10 DG\n\n20. CD Teruel — 8 pts\n   14 PJ · 1 G · 5
+  E · 8 P · -15 DG\n\nFont: RFEF Marcadores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Nou Sardenya
 DTSTART;TZID=Europe/Madrid:20261011T181500
@@ -244,8 +244,8 @@ DTEND;TZID=Europe/Madrid:20261011T203000
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:8:32bd5efc9542222a@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:FC Cartagena - CE Europa
 DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 8\nLocal: F
  C Cartagena\nVisitant: CE Europa\nEstat: Finalitzat\nResultat: 3-0\nEstadi
@@ -254,23 +254,23 @@ DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 8\nLocal: F
   27 pts\n   14 PJ · 7 G · 6 E · 1 P · +14 DG\n\n3. AD Alcorcón — 25
   pts\n   14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Cartagena — 25 p
  ts\n   14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24 pts\n   1
- 4 PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   13
-  PJ · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ
+ 4 PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   14
+  PJ · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ
   · 6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Alicante CF — 21 pts\n
-    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequera CF — 20 pts\n   1
- 4 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid Castilla — 19 pts
- \n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Huesca — 18 pts\n   1
- 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Madrileño — 17 pts
- \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algeciras CF — 17 pts\n
-    14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant Andreu — 16 pts\n
-    13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic de Tarragona —
-  16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Europa — 13 p
- ts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 pts
- \n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos C
- F — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majad
- ahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n20. CD Terue
- l — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcado
- res · marcadores.rfef.es
+    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Madrid Castilla — 20 p
+ ts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. Antequera CF — 20 pts
+ \n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sant Andreu — 19 pts
+ \n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Huesca — 18 pts\n   1
+ 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Madrileño — 17 pts
+ \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de Tarragona
+  — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15. Algeciras CF
+  — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europa — 1
+ 3 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 p
+ ts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos
+  CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Maj
+ adahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n20. CD Ter
+ uel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: RFEF Marca
+ dores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Estadio Municipal Cartagonova
 DTSTART;TZID=Europe/Madrid:20261016T190000
@@ -278,8 +278,8 @@ DTEND;TZID=Europe/Madrid:20261016T211500
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:9:3d8df4a070c7135c@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:CE Europa - Real Zaragoza
 DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 9\nLocal: C
  E Europa\nVisitant: Real Zaragoza\nEstat: Partit\nEstadi: Nou Sardenya\n\n
@@ -288,22 +288,22 @@ DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 9\nLocal: C
   P · +14 DG\n\n3. AD Alcorcón — 25 pts\n   14 PJ · 6 G · 7 E · 1 P
   · +11 DG\n\n4. FC Cartagena — 25 pts\n   14 PJ · 7 G · 4 E · 3 P ·
   +8 DG\n\n5. UD Ibiza — 24 pts\n   14 PJ · 7 G · 3 E · 4 P · +10 DG
- \n\n6. Real Murcia CF — 23 pts\n   13 PJ · 7 G · 2 E · 4 P · +5 DG\n
+ \n\n6. Real Murcia CF — 23 pts\n   14 PJ · 7 G · 2 E · 5 P · +3 DG\n
  \n7. Real Jaén CF — 22 pts\n   14 PJ · 6 G · 4 E · 4 P · +0 DG\n\n8
  . Hércules de Alicante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1
-  DG\n\n9. Antequera CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG
- \n\n10. Real Madrid Castilla — 19 pts\n   13 PJ · 5 G · 4 E · 4 P ·
-  +1 DG\n\n11. SD Huesca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG
- \n\n12. Atlético Madrileño — 17 pts\n   14 PJ · 4 G · 5 E · 5 P ·
-  +0 DG\n\n13. Algeciras CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3
-  DG\n\n14. UE Sant Andreu — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · +1
-  DG\n\n15. Gimnàstic de Tarragona — 16 pts\n   13 PJ · 4 G · 4 E · 5
-  P · -2 DG\n\n16. CE Europa — 13 pts\n   14 PJ · 4 G · 1 E · 9 P ·
-  -14 DG\n\n17. Águilas FC — 12 pts\n   14 PJ · 2 G · 6 E · 6 P · -9
-  DG\n\n18. Juventud de Torremolinos CF — 11 pts\n   14 PJ · 2 G · 5 E
-  · 7 P · -11 DG\n\n19. CF Rayo Majadahonda — 7 pts\n   13 PJ · 2 G ·
-  1 E · 10 P · -10 DG\n\n20. CD Teruel — 7 pts\n   13 PJ · 1 G · 4 E
-  · 8 P · -15 DG\n\nFont: RFEF Marcadores · marcadores.rfef.es
+  DG\n\n9. Real Madrid Castilla — 20 pts\n   14 PJ · 5 G · 5 E · 4 P
+  · +1 DG\n\n10. Antequera CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P ·
+  +3 DG\n\n11. UE Sant Andreu — 19 pts\n   14 PJ · 5 G · 4 E · 5 P ·
+  +3 DG\n\n12. SD Huesca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG
+ \n\n13. Atlético Madrileño — 17 pts\n   14 PJ · 4 G · 5 E · 5 P ·
+  +0 DG\n\n14. Gimnàstic de Tarragona — 17 pts\n   14 PJ · 4 G · 5 E
+  · 5 P · -2 DG\n\n15. Algeciras CF — 17 pts\n   14 PJ · 5 G · 2 E ·
+  7 P · -3 DG\n\n16. CE Europa — 13 pts\n   14 PJ · 4 G · 1 E · 9 P
+  · -14 DG\n\n17. Águilas FC — 12 pts\n   14 PJ · 2 G · 6 E · 6 P ·
+  -9 DG\n\n18. Juventud de Torremolinos CF — 11 pts\n   14 PJ · 2 G · 5
+  E · 7 P · -11 DG\n\n19. CF Rayo Majadahonda — 8 pts\n   14 PJ · 2 G
+  · 2 E · 10 P · -10 DG\n\n20. CD Teruel — 8 pts\n   14 PJ · 1 G · 5
+  E · 8 P · -15 DG\n\nFont: RFEF Marcadores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Nou Sardenya
 DTSTART;TZID=Europe/Madrid:20261023T211800
@@ -311,8 +311,8 @@ DTEND;TZID=Europe/Madrid:20261023T233300
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:10:1a1feb7b5ef5799c@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:UD Ibiza - CE Europa
 DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 10\nLocal:
   UD Ibiza\nVisitant: CE Europa\nEstat: Partit\nEstadi: Estadi Municipal Ca
@@ -321,22 +321,22 @@ DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 10\nLocal:
   G · 6 E · 1 P · +14 DG\n\n3. AD Alcorcón — 25 pts\n   14 PJ · 6 G
   · 7 E · 1 P · +11 DG\n\n4. FC Cartagena — 25 pts\n   14 PJ · 7 G ·
   4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24 pts\n   14 PJ · 7 G · 3 E ·
-  4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   13 PJ · 7 G · 2 E ·
-  4 P · +5 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ · 6 G · 4 E · 4
+  4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   14 PJ · 7 G · 2 E ·
+  5 P · +3 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ · 6 G · 4 E · 4
   P · +0 DG\n\n8. Hércules de Alicante CF — 21 pts\n   14 PJ · 6 G ·
-  3 E · 5 P · -1 DG\n\n9. Antequera CF — 20 pts\n   14 PJ · 5 G · 5 E
-  · 4 P · +3 DG\n\n10. Real Madrid Castilla — 19 pts\n   13 PJ · 5 G
-  · 4 E · 4 P · +1 DG\n\n11. SD Huesca — 18 pts\n   14 PJ · 4 G · 6
-  E · 4 P · -3 DG\n\n12. Atlético Madrileño — 17 pts\n   14 PJ · 4 G
-  · 5 E · 5 P · +0 DG\n\n13. Algeciras CF — 17 pts\n   14 PJ · 5 G ·
-  2 E · 7 P · -3 DG\n\n14. UE Sant Andreu — 16 pts\n   13 PJ · 4 G ·
-  4 E · 5 P · +1 DG\n\n15. Gimnàstic de Tarragona — 16 pts\n   13 PJ
-  · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Europa — 13 pts\n   14 PJ · 4
+  3 E · 5 P · -1 DG\n\n9. Real Madrid Castilla — 20 pts\n   14 PJ · 5
+  G · 5 E · 4 P · +1 DG\n\n10. Antequera CF — 20 pts\n   14 PJ · 5 G
+  · 5 E · 4 P · +3 DG\n\n11. UE Sant Andreu — 19 pts\n   14 PJ · 5 G
+  · 4 E · 5 P · +3 DG\n\n12. SD Huesca — 18 pts\n   14 PJ · 4 G · 6
+  E · 4 P · -3 DG\n\n13. Atlético Madrileño — 17 pts\n   14 PJ · 4 G
+  · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de Tarragona — 17 pts\n   14 P
+ J · 4 G · 5 E · 5 P · -2 DG\n\n15. Algeciras CF — 17 pts\n   14 PJ
+  · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europa — 13 pts\n   14 PJ · 4
   G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 pts\n   14 PJ · 2 G
   · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos CF — 11 pts\n
-    14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majadahonda — 7 p
- ts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n20. CD Teruel — 7 pts\n
-    13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcadores · marcad
+    14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majadahonda — 8 p
+ ts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n20. CD Teruel — 8 pts\n
+    14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: RFEF Marcadores · marcad
  ores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Estadi Municipal Can Misses
@@ -345,8 +345,8 @@ DTEND;TZID=Europe/Madrid:20261030T231500
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:11:16c802c69fddbcd6@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:CE Europa - Atlético Madrileño
 DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 11\nLocal:
   CE Europa\nVisitant: Atlético Madrileño\nEstat: Finalitzat\nResultat: 3
@@ -355,23 +355,23 @@ DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 11\nLocal:
  \n   14 PJ · 7 G · 6 E · 1 P · +14 DG\n\n3. AD Alcorcón — 25 pts\n
     14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Cartagena — 25 pts\n
     14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24 pts\n   14 PJ
-  · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   13 PJ
-  · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ ·
+  · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   14 PJ
+  · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ ·
   6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Alicante CF — 21 pts\n
-    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequera CF — 20 pts\n   1
- 4 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid Castilla — 19 pts
- \n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Huesca — 18 pts\n   1
- 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Madrileño — 17 pts
- \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algeciras CF — 17 pts\n
-    14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant Andreu — 16 pts\n
-    13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic de Tarragona —
-  16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Europa — 13 p
- ts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 pts
- \n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos C
- F — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majad
- ahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n20. CD Terue
- l — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcado
- res · marcadores.rfef.es
+    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Madrid Castilla — 20 p
+ ts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. Antequera CF — 20 pts
+ \n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sant Andreu — 19 pts
+ \n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Huesca — 18 pts\n   1
+ 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Madrileño — 17 pts
+ \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de Tarragona
+  — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15. Algeciras CF
+  — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europa — 1
+ 3 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 p
+ ts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos
+  CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Maj
+ adahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n20. CD Ter
+ uel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: RFEF Marca
+ dores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Nou Sardenya
 DTSTART;TZID=Europe/Madrid:20261108T120000
@@ -379,8 +379,8 @@ DTEND;TZID=Europe/Madrid:20261108T141500
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:12:56779e799c190be0@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:CE Europa - UE Sant Andreu
 DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 12\nLocal:
   CE Europa\nVisitant: UE Sant Andreu\nEstat: Partit\nEstadi: RCDE Stadium
@@ -389,22 +389,22 @@ DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 12\nLocal:
   · 1 P · +14 DG\n\n3. AD Alcorcón — 25 pts\n   14 PJ · 6 G · 7 E ·
   1 P · +11 DG\n\n4. FC Cartagena — 25 pts\n   14 PJ · 7 G · 4 E · 3
   P · +8 DG\n\n5. UD Ibiza — 24 pts\n   14 PJ · 7 G · 3 E · 4 P · +1
- 0 DG\n\n6. Real Murcia CF — 23 pts\n   13 PJ · 7 G · 2 E · 4 P · +5
+ 0 DG\n\n6. Real Murcia CF — 23 pts\n   14 PJ · 7 G · 2 E · 5 P · +3
   DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ · 6 G · 4 E · 4 P · +0 DG
  \n\n8. Hércules de Alicante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5 P
-  · -1 DG\n\n9. Antequera CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P ·
-  +3 DG\n\n10. Real Madrid Castilla — 19 pts\n   13 PJ · 5 G · 4 E · 4
-  P · +1 DG\n\n11. SD Huesca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P ·
-  -3 DG\n\n12. Atlético Madrileño — 17 pts\n   14 PJ · 4 G · 5 E · 5
-  P · +0 DG\n\n13. Algeciras CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P
-  · -3 DG\n\n14. UE Sant Andreu — 16 pts\n   13 PJ · 4 G · 4 E · 5 P
-  · +1 DG\n\n15. Gimnàstic de Tarragona — 16 pts\n   13 PJ · 4 G · 4
-  E · 5 P · -2 DG\n\n16. CE Europa — 13 pts\n   14 PJ · 4 G · 1 E ·
+  · -1 DG\n\n9. Real Madrid Castilla — 20 pts\n   14 PJ · 5 G · 5 E ·
+  4 P · +1 DG\n\n10. Antequera CF — 20 pts\n   14 PJ · 5 G · 5 E · 4
+  P · +3 DG\n\n11. UE Sant Andreu — 19 pts\n   14 PJ · 5 G · 4 E · 5
+  P · +3 DG\n\n12. SD Huesca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P ·
+  -3 DG\n\n13. Atlético Madrileño — 17 pts\n   14 PJ · 4 G · 5 E · 5
+  P · +0 DG\n\n14. Gimnàstic de Tarragona — 17 pts\n   14 PJ · 4 G ·
+  5 E · 5 P · -2 DG\n\n15. Algeciras CF — 17 pts\n   14 PJ · 5 G · 2
+  E · 7 P · -3 DG\n\n16. CE Europa — 13 pts\n   14 PJ · 4 G · 1 E ·
   9 P · -14 DG\n\n17. Águilas FC — 12 pts\n   14 PJ · 2 G · 6 E · 6
   P · -9 DG\n\n18. Juventud de Torremolinos CF — 11 pts\n   14 PJ · 2 G
-  · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majadahonda — 7 pts\n   13 PJ ·
-  2 G · 1 E · 10 P · -10 DG\n\n20. CD Teruel — 7 pts\n   13 PJ · 1 G
-  · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcadores · marcadores.rfef.es
+  · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majadahonda — 8 pts\n   14 PJ ·
+  2 G · 2 E · 10 P · -10 DG\n\n20. CD Teruel — 8 pts\n   14 PJ · 1 G
+  · 5 E · 8 P · -15 DG\n\nFont: RFEF Marcadores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:RCDE Stadium
 DTSTART;TZID=Europe/Madrid:20261114T184800
@@ -412,8 +412,8 @@ DTEND;TZID=Europe/Madrid:20261114T210300
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:13:a9f951a81ae62533@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:Águilas FC - CE Europa
 DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 13\nLocal:
   Águilas FC\nVisitant: CE Europa\nEstat: Partit\nEstadi: Estadio El Rubia
@@ -422,22 +422,22 @@ DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 13\nLocal:
   E · 1 P · +14 DG\n\n3. AD Alcorcón — 25 pts\n   14 PJ · 6 G · 7 E
   · 1 P · +11 DG\n\n4. FC Cartagena — 25 pts\n   14 PJ · 7 G · 4 E ·
   3 P · +8 DG\n\n5. UD Ibiza — 24 pts\n   14 PJ · 7 G · 3 E · 4 P ·
-  +10 DG\n\n6. Real Murcia CF — 23 pts\n   13 PJ · 7 G · 2 E · 4 P ·
-  +5 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ · 6 G · 4 E · 4 P · +0
+  +10 DG\n\n6. Real Murcia CF — 23 pts\n   14 PJ · 7 G · 2 E · 5 P ·
+  +3 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ · 6 G · 4 E · 4 P · +0
   DG\n\n8. Hércules de Alicante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5
-  P · -1 DG\n\n9. Antequera CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P
-  · +3 DG\n\n10. Real Madrid Castilla — 19 pts\n   13 PJ · 5 G · 4 E
-  · 4 P · +1 DG\n\n11. SD Huesca — 18 pts\n   14 PJ · 4 G · 6 E · 4
-  P · -3 DG\n\n12. Atlético Madrileño — 17 pts\n   14 PJ · 4 G · 5 E
-  · 5 P · +0 DG\n\n13. Algeciras CF — 17 pts\n   14 PJ · 5 G · 2 E ·
-  7 P · -3 DG\n\n14. UE Sant Andreu — 16 pts\n   13 PJ · 4 G · 4 E ·
-  5 P · +1 DG\n\n15. Gimnàstic de Tarragona — 16 pts\n   13 PJ · 4 G
-  · 4 E · 5 P · -2 DG\n\n16. CE Europa — 13 pts\n   14 PJ · 4 G · 1
+  P · -1 DG\n\n9. Real Madrid Castilla — 20 pts\n   14 PJ · 5 G · 5 E
+  · 4 P · +1 DG\n\n10. Antequera CF — 20 pts\n   14 PJ · 5 G · 5 E ·
+  4 P · +3 DG\n\n11. UE Sant Andreu — 19 pts\n   14 PJ · 5 G · 4 E ·
+  5 P · +3 DG\n\n12. SD Huesca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P
+  · -3 DG\n\n13. Atlético Madrileño — 17 pts\n   14 PJ · 4 G · 5 E
+  · 5 P · +0 DG\n\n14. Gimnàstic de Tarragona — 17 pts\n   14 PJ · 4
+  G · 5 E · 5 P · -2 DG\n\n15. Algeciras CF — 17 pts\n   14 PJ · 5 G
+  · 2 E · 7 P · -3 DG\n\n16. CE Europa — 13 pts\n   14 PJ · 4 G · 1
   E · 9 P · -14 DG\n\n17. Águilas FC — 12 pts\n   14 PJ · 2 G · 6 E
   · 6 P · -9 DG\n\n18. Juventud de Torremolinos CF — 11 pts\n   14 PJ
-  · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majadahonda — 7 pts\n   1
- 3 PJ · 2 G · 1 E · 10 P · -10 DG\n\n20. CD Teruel — 7 pts\n   13 PJ
-  · 1 G · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcadores · marcadores.rfe
+  · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majadahonda — 8 pts\n   1
+ 4 PJ · 2 G · 2 E · 10 P · -10 DG\n\n20. CD Teruel — 8 pts\n   14 PJ
+  · 1 G · 5 E · 8 P · -15 DG\n\nFont: RFEF Marcadores · marcadores.rfe
  f.es
 STATUS:CONFIRMED
 LOCATION:Estadio El Rubial
@@ -446,8 +446,8 @@ DTEND;TZID=Europe/Madrid:20261121T210000
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:14:90429e4ab22530e1@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:CE Europa - Villarreal CF "B"
 DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 14\nLocal:
   CE Europa\nVisitant: Villarreal CF "B"\nEstat: Partit\nEstadi: Nou Sarden
@@ -456,22 +456,22 @@ DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 14\nLocal:
   E · 1 P · +14 DG\n\n3. AD Alcorcón — 25 pts\n   14 PJ · 6 G · 7 E
   · 1 P · +11 DG\n\n4. FC Cartagena — 25 pts\n   14 PJ · 7 G · 4 E ·
   3 P · +8 DG\n\n5. UD Ibiza — 24 pts\n   14 PJ · 7 G · 3 E · 4 P ·
-  +10 DG\n\n6. Real Murcia CF — 23 pts\n   13 PJ · 7 G · 2 E · 4 P ·
-  +5 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ · 6 G · 4 E · 4 P · +0
+  +10 DG\n\n6. Real Murcia CF — 23 pts\n   14 PJ · 7 G · 2 E · 5 P ·
+  +3 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ · 6 G · 4 E · 4 P · +0
   DG\n\n8. Hércules de Alicante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5
-  P · -1 DG\n\n9. Antequera CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P
-  · +3 DG\n\n10. Real Madrid Castilla — 19 pts\n   13 PJ · 5 G · 4 E
-  · 4 P · +1 DG\n\n11. SD Huesca — 18 pts\n   14 PJ · 4 G · 6 E · 4
-  P · -3 DG\n\n12. Atlético Madrileño — 17 pts\n   14 PJ · 4 G · 5 E
-  · 5 P · +0 DG\n\n13. Algeciras CF — 17 pts\n   14 PJ · 5 G · 2 E ·
-  7 P · -3 DG\n\n14. UE Sant Andreu — 16 pts\n   13 PJ · 4 G · 4 E ·
-  5 P · +1 DG\n\n15. Gimnàstic de Tarragona — 16 pts\n   13 PJ · 4 G
-  · 4 E · 5 P · -2 DG\n\n16. CE Europa — 13 pts\n   14 PJ · 4 G · 1
+  P · -1 DG\n\n9. Real Madrid Castilla — 20 pts\n   14 PJ · 5 G · 5 E
+  · 4 P · +1 DG\n\n10. Antequera CF — 20 pts\n   14 PJ · 5 G · 5 E ·
+  4 P · +3 DG\n\n11. UE Sant Andreu — 19 pts\n   14 PJ · 5 G · 4 E ·
+  5 P · +3 DG\n\n12. SD Huesca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P
+  · -3 DG\n\n13. Atlético Madrileño — 17 pts\n   14 PJ · 4 G · 5 E
+  · 5 P · +0 DG\n\n14. Gimnàstic de Tarragona — 17 pts\n   14 PJ · 4
+  G · 5 E · 5 P · -2 DG\n\n15. Algeciras CF — 17 pts\n   14 PJ · 5 G
+  · 2 E · 7 P · -3 DG\n\n16. CE Europa — 13 pts\n   14 PJ · 4 G · 1
   E · 9 P · -14 DG\n\n17. Águilas FC — 12 pts\n   14 PJ · 2 G · 6 E
   · 6 P · -9 DG\n\n18. Juventud de Torremolinos CF — 11 pts\n   14 PJ
-  · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majadahonda — 7 pts\n   1
- 3 PJ · 2 G · 1 E · 10 P · -10 DG\n\n20. CD Teruel — 7 pts\n   13 PJ
-  · 1 G · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcadores · marcadores.rfe
+  · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majadahonda — 8 pts\n   1
+ 4 PJ · 2 G · 2 E · 10 P · -10 DG\n\n20. CD Teruel — 8 pts\n   14 PJ
+  · 1 G · 5 E · 8 P · -15 DG\n\nFont: RFEF Marcadores · marcadores.rfe
  f.es
 STATUS:CONFIRMED
 LOCATION:Nou Sardenya
@@ -480,8 +480,8 @@ DTEND;TZID=Europe/Madrid:20261128T211900
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:15:76438371b61b286e@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:Antequera CF - CE Europa
 DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 15\nLocal:
   Antequera CF\nVisitant: CE Europa\nEstat: Partit\nEstadi: Nuevo Estadio E
@@ -490,22 +490,22 @@ DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 15\nLocal:
   G · 6 E · 1 P · +14 DG\n\n3. AD Alcorcón — 25 pts\n   14 PJ · 6 G
   · 7 E · 1 P · +11 DG\n\n4. FC Cartagena — 25 pts\n   14 PJ · 7 G ·
   4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24 pts\n   14 PJ · 7 G · 3 E ·
-  4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   13 PJ · 7 G · 2 E ·
-  4 P · +5 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ · 6 G · 4 E · 4
+  4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   14 PJ · 7 G · 2 E ·
+  5 P · +3 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ · 6 G · 4 E · 4
   P · +0 DG\n\n8. Hércules de Alicante CF — 21 pts\n   14 PJ · 6 G ·
-  3 E · 5 P · -1 DG\n\n9. Antequera CF — 20 pts\n   14 PJ · 5 G · 5 E
-  · 4 P · +3 DG\n\n10. Real Madrid Castilla — 19 pts\n   13 PJ · 5 G
-  · 4 E · 4 P · +1 DG\n\n11. SD Huesca — 18 pts\n   14 PJ · 4 G · 6
-  E · 4 P · -3 DG\n\n12. Atlético Madrileño — 17 pts\n   14 PJ · 4 G
-  · 5 E · 5 P · +0 DG\n\n13. Algeciras CF — 17 pts\n   14 PJ · 5 G ·
-  2 E · 7 P · -3 DG\n\n14. UE Sant Andreu — 16 pts\n   13 PJ · 4 G ·
-  4 E · 5 P · +1 DG\n\n15. Gimnàstic de Tarragona — 16 pts\n   13 PJ
-  · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Europa — 13 pts\n   14 PJ · 4
+  3 E · 5 P · -1 DG\n\n9. Real Madrid Castilla — 20 pts\n   14 PJ · 5
+  G · 5 E · 4 P · +1 DG\n\n10. Antequera CF — 20 pts\n   14 PJ · 5 G
+  · 5 E · 4 P · +3 DG\n\n11. UE Sant Andreu — 19 pts\n   14 PJ · 5 G
+  · 4 E · 5 P · +3 DG\n\n12. SD Huesca — 18 pts\n   14 PJ · 4 G · 6
+  E · 4 P · -3 DG\n\n13. Atlético Madrileño — 17 pts\n   14 PJ · 4 G
+  · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de Tarragona — 17 pts\n   14 P
+ J · 4 G · 5 E · 5 P · -2 DG\n\n15. Algeciras CF — 17 pts\n   14 PJ
+  · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europa — 13 pts\n   14 PJ · 4
   G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 pts\n   14 PJ · 2 G
   · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos CF — 11 pts\n
-    14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majadahonda — 7 p
- ts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n20. CD Teruel — 7 pts\n
-    13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcadores · marcad
+    14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majadahonda — 8 p
+ ts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n20. CD Teruel — 8 pts\n
+    14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: RFEF Marcadores · marcad
  ores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Nuevo Estadio El Maulí
@@ -514,8 +514,8 @@ DTEND;TZID=Europe/Madrid:20261206T181500
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:16:641b8722600de5ca@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:Juventud de Torremolinos CF - CE Europa
 DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 16\nLocal:
   Juventud de Torremolinos CF\nVisitant: CE Europa\nEstat: Partit\nEstadi:
@@ -524,23 +524,23 @@ DESCRIPTION:Competició: Primera Federació · Grup 2\nJornada: 16\nLocal:
   pts\n   14 PJ · 7 G · 6 E · 1 P · +14 DG\n\n3. AD Alcorcón — 25 p
  ts\n   14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Cartagena — 25 pts
  \n   14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24 pts\n   14
-  PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   13
-  PJ · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ
+  PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   14
+  PJ · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ
   · 6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Alicante CF — 21 pts\n
-    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequera CF — 20 pts\n   1
- 4 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid Castilla — 19 pts
- \n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Huesca — 18 pts\n   1
- 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Madrileño — 17 pts
- \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algeciras CF — 17 pts\n
-    14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant Andreu — 16 pts\n
-    13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic de Tarragona —
-  16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Europa — 13 p
- ts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 pts
- \n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos C
- F — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majad
- ahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n20. CD Terue
- l — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcado
- res · marcadores.rfef.es
+    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Madrid Castilla — 20 p
+ ts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. Antequera CF — 20 pts
+ \n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sant Andreu — 19 pts
+ \n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Huesca — 18 pts\n   1
+ 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Madrileño — 17 pts
+ \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de Tarragona
+  — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15. Algeciras CF
+  — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europa — 1
+ 3 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 p
+ ts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos
+  CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Maj
+ adahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n20. CD Ter
+ uel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: RFEF Marca
+ dores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Estadio Municipal El Pozuelo
 DTSTART;TZID=Europe/Madrid:20261213T200000
@@ -548,8 +548,8 @@ DTEND;TZID=Europe/Madrid:20261213T221500
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:17:63ef2cd8207197b4@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:CE Europa - Gimnàstic de Tarragona · Horari per confirmar
 DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  mada (font secundària): 20/12/2026 17:00\nCompetició: Primera Federació
@@ -560,21 +560,21 @@ DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  n — 25 pts\n   14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Cartagena
   — 25 pts\n   14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24
   pts\n   14 PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23
-  pts\n   13 PJ · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF — 22 p
+  pts\n   14 PJ · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF — 22 p
  ts\n   14 PJ · 6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Alicante CF
-  — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequera CF —
-  20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid Castill
- a — 19 pts\n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Huesca —
-  18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Madrileñ
- o — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algeciras CF
-  — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant Andreu
-  — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic de T
- arragona — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Euro
- pa — 13 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC
+  — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Madrid Cas
+ tilla — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. Antequera
+  CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sant Andr
+ eu — 19 pts\n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Huesca —
+  18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Madrileñ
+ o — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de
+  Tarragona — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15. Algec
+ iras CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europ
+ a — 13 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC
   — 12 pts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Tor
  remolinos CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF
-  Rayo Majadahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n2
- 0. CD Teruel — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: R
+  Rayo Majadahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n2
+ 0. CD Teruel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: R
  FEF Marcadores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Nou Sardenya
@@ -583,8 +583,8 @@ DTEND;VALUE=DATE:20261221
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:18:37fb0bd7cad314fa@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:Real Madrid Castilla - CE Europa · Horari per confirmar
 DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  mada (font secundària): 03/01/2027 17:00\nCompetició: Primera Federació
@@ -595,21 +595,21 @@ DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
   AD Alcorcón — 25 pts\n   14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC
   Cartagena — 25 pts\n   14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibi
  za — 24 pts\n   14 PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia C
- F — 23 pts\n   13 PJ · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF
+ F — 23 pts\n   14 PJ · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF
   — 22 pts\n   14 PJ · 6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Ali
- cante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequer
- a CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid
-  Castilla — 19 pts\n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Hue
- sca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Ma
- drileño — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algecir
- as CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant An
- dreu — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic
-  de Tarragona — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE
+ cante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Mad
+ rid Castilla — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. An
+ tequera CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sa
+ nt Andreu — 19 pts\n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Hue
+ sca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Ma
+ drileño — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàs
+ tic de Tarragona — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15.
+  Algeciras CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE
   Europa — 13 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águila
  s FC — 12 pts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de
   Torremolinos CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19
- . CF Rayo Majadahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG
- \n\n20. CD Teruel — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFo
+ . CF Rayo Majadahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG
+ \n\n20. CD Teruel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFo
  nt: RFEF Marcadores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Estadio Alfredo Di Stéfano
@@ -618,8 +618,8 @@ DTEND;VALUE=DATE:20270104
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:19:f906a97e2745a8da@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:CE Europa - CD Teruel · Horari per confirmar
 DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  mada (font secundària): 10/01/2027 17:00\nCompetició: Primera Federació
@@ -629,23 +629,23 @@ DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  \n   14 PJ · 7 G · 6 E · 1 P · +14 DG\n\n3. AD Alcorcón — 25 pts\n
     14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Cartagena — 25 pts\n
     14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24 pts\n   14 PJ
-  · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   13 PJ
-  · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ ·
+  · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   14 PJ
+  · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ ·
   6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Alicante CF — 21 pts\n
-    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequera CF — 20 pts\n   1
- 4 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid Castilla — 19 pts
- \n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Huesca — 18 pts\n   1
- 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Madrileño — 17 pts
- \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algeciras CF — 17 pts\n
-    14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant Andreu — 16 pts\n
-    13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic de Tarragona —
-  16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Europa — 13 p
- ts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 pts
- \n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos C
- F — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majad
- ahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n20. CD Terue
- l — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcado
- res · marcadores.rfef.es
+    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Madrid Castilla — 20 p
+ ts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. Antequera CF — 20 pts
+ \n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sant Andreu — 19 pts
+ \n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Huesca — 18 pts\n   1
+ 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Madrileño — 17 pts
+ \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de Tarragona
+  — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15. Algeciras CF
+  — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europa — 1
+ 3 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 p
+ ts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos
+  CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Maj
+ adahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n20. CD Ter
+ uel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: RFEF Marca
+ dores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Nou Sardenya
 DTSTART;VALUE=DATE:20270110
@@ -653,8 +653,8 @@ DTEND;VALUE=DATE:20270111
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:20:1da704066ce3ddbb@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:Hércules de Alicante CF - CE Europa · Horari per confirmar
 DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  mada (font secundària): 17/01/2027 17:00\nCompetició: Primera Federació
@@ -665,22 +665,22 @@ DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  3. AD Alcorcón — 25 pts\n   14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4.
   FC Cartagena — 25 pts\n   14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD
   Ibiza — 24 pts\n   14 PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murc
- ia CF — 23 pts\n   13 PJ · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén
+ ia CF — 23 pts\n   14 PJ · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén
   CF — 22 pts\n   14 PJ · 6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de
-  Alicante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Ante
- quera CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Ma
- drid Castilla — 19 pts\n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD
-  Huesca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlétic
- o Madrileño — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Alg
- eciras CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE San
- t Andreu — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàs
- tic de Tarragona — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16.
-  CE Europa — 13 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águ
- ilas FC — 12 pts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud
-  de Torremolinos CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n
- \n19. CF Rayo Majadahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10
-  DG\n\n20. CD Teruel — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n
- \nFont: RFEF Marcadores · marcadores.rfef.es
+  Alicante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real
+  Madrid Castilla — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10.
+  Antequera CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE
+  Sant Andreu — 19 pts\n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD
+  Huesca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlétic
+ o Madrileño — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gim
+ nàstic de Tarragona — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n
+ \n15. Algeciras CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n1
+ 6. CE Europa — 13 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Á
+ guilas FC — 12 pts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juven
+ tud de Torremolinos CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG
+ \n\n19. CF Rayo Majadahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -
+ 10 DG\n\n20. CD Teruel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG
+ \n\nFont: RFEF Marcadores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Estadio José Rico Pérez
 DTSTART;VALUE=DATE:20270117
@@ -688,8 +688,8 @@ DTEND;VALUE=DATE:20270118
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:21:e470606bbf59855c@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:CF Rayo Majadahonda - CE Europa · Horari per confirmar
 DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  mada (font secundària): 24/01/2027 17:00\nCompetició: Primera Federació
@@ -700,21 +700,21 @@ DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
   Alcorcón — 25 pts\n   14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Ca
  rtagena — 25 pts\n   14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza
   — 24 pts\n   14 PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF
-  — 23 pts\n   13 PJ · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF
+  — 23 pts\n   14 PJ · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF
   — 22 pts\n   14 PJ · 6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Ali
- cante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequer
- a CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid
-  Castilla — 19 pts\n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Hue
- sca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Ma
- drileño — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algecir
- as CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant An
- dreu — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic
-  de Tarragona — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE
+ cante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Mad
+ rid Castilla — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. An
+ tequera CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sa
+ nt Andreu — 19 pts\n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Hue
+ sca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Ma
+ drileño — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàs
+ tic de Tarragona — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15.
+  Algeciras CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE
   Europa — 13 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águila
  s FC — 12 pts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de
   Torremolinos CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19
- . CF Rayo Majadahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG
- \n\n20. CD Teruel — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFo
+ . CF Rayo Majadahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG
+ \n\n20. CD Teruel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFo
  nt: RFEF Marcadores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Cerro del Espino - Campo 1
@@ -723,8 +723,8 @@ DTEND;VALUE=DATE:20270125
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:22:8e9f0b5852e35091@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:CE Europa - Real Murcia CF · Horari per confirmar
 DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  mada (font secundària): 31/01/2027 17:00\nCompetició: Primera Federació
@@ -734,23 +734,23 @@ DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
   27 pts\n   14 PJ · 7 G · 6 E · 1 P · +14 DG\n\n3. AD Alcorcón — 25
   pts\n   14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Cartagena — 25 p
  ts\n   14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24 pts\n   1
- 4 PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   13
-  PJ · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ
+ 4 PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   14
+  PJ · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ
   · 6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Alicante CF — 21 pts\n
-    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequera CF — 20 pts\n   1
- 4 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid Castilla — 19 pts
- \n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Huesca — 18 pts\n   1
- 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Madrileño — 17 pts
- \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algeciras CF — 17 pts\n
-    14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant Andreu — 16 pts\n
-    13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic de Tarragona —
-  16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Europa — 13 p
- ts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 pts
- \n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos C
- F — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majad
- ahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n20. CD Terue
- l — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcado
- res · marcadores.rfef.es
+    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Madrid Castilla — 20 p
+ ts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. Antequera CF — 20 pts
+ \n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sant Andreu — 19 pts
+ \n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Huesca — 18 pts\n   1
+ 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Madrileño — 17 pts
+ \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de Tarragona
+  — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15. Algeciras CF
+  — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europa — 1
+ 3 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 p
+ ts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos
+  CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Maj
+ adahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n20. CD Ter
+ uel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: RFEF Marca
+ dores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Nou Sardenya
 DTSTART;VALUE=DATE:20270131
@@ -758,8 +758,8 @@ DTEND;VALUE=DATE:20270201
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:23:d7dd61422d485f51@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:Algeciras CF - CE Europa · Horari per confirmar
 DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  mada (font secundària): 06/02/2027 17:00\nCompetició: Primera Federació
@@ -770,21 +770,21 @@ DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
   Alcorcón — 25 pts\n   14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Ca
  rtagena — 25 pts\n   14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza
   — 24 pts\n   14 PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF
-  — 23 pts\n   13 PJ · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF
+  — 23 pts\n   14 PJ · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF
   — 22 pts\n   14 PJ · 6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Ali
- cante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequer
- a CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid
-  Castilla — 19 pts\n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Hue
- sca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Ma
- drileño — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algecir
- as CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant An
- dreu — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic
-  de Tarragona — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE
+ cante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Mad
+ rid Castilla — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. An
+ tequera CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sa
+ nt Andreu — 19 pts\n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Hue
+ sca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Ma
+ drileño — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàs
+ tic de Tarragona — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15.
+  Algeciras CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE
   Europa — 13 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águila
  s FC — 12 pts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de
   Torremolinos CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19
- . CF Rayo Majadahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG
- \n\n20. CD Teruel — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFo
+ . CF Rayo Majadahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG
+ \n\n20. CD Teruel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFo
  nt: RFEF Marcadores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Estadio Municipal Nuevo Mirador
@@ -793,8 +793,8 @@ DTEND;VALUE=DATE:20270208
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:24:ca0ecd38e9db1e35@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:CE Europa - Águilas FC · Horari per confirmar
 DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  mada (font secundària): 14/02/2027 17:00\nCompetició: Primera Federació
@@ -804,23 +804,23 @@ DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  ts\n   14 PJ · 7 G · 6 E · 1 P · +14 DG\n\n3. AD Alcorcón — 25 pts
  \n   14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Cartagena — 25 pts\n
     14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24 pts\n   14 PJ
-  · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   13 PJ
-  · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ ·
+  · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   14 PJ
+  · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ ·
   6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Alicante CF — 21 pts\n
-    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequera CF — 20 pts\n   1
- 4 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid Castilla — 19 pts
- \n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Huesca — 18 pts\n   1
- 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Madrileño — 17 pts
- \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algeciras CF — 17 pts\n
-    14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant Andreu — 16 pts\n
-    13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic de Tarragona —
-  16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Europa — 13 p
- ts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 pts
- \n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos C
- F — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majad
- ahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n20. CD Terue
- l — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcado
- res · marcadores.rfef.es
+    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Madrid Castilla — 20 p
+ ts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. Antequera CF — 20 pts
+ \n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sant Andreu — 19 pts
+ \n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Huesca — 18 pts\n   1
+ 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Madrileño — 17 pts
+ \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de Tarragona
+  — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15. Algeciras CF
+  — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europa — 1
+ 3 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 p
+ ts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos
+  CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Maj
+ adahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n20. CD Ter
+ uel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: RFEF Marca
+ dores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Nou Sardenya
 DTSTART;VALUE=DATE:20270214
@@ -828,8 +828,8 @@ DTEND;VALUE=DATE:20270215
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:25:5b3b429f0a2bc5ae@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:Real Zaragoza - CE Europa · Horari per confirmar
 DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  mada (font secundària): 21/02/2027 17:00\nCompetició: Primera Federació
@@ -840,21 +840,21 @@ DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
   Alcorcón — 25 pts\n   14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Ca
  rtagena — 25 pts\n   14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza
   — 24 pts\n   14 PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF
-  — 23 pts\n   13 PJ · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF
+  — 23 pts\n   14 PJ · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF
   — 22 pts\n   14 PJ · 6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Ali
- cante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequer
- a CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid
-  Castilla — 19 pts\n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Hue
- sca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Ma
- drileño — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algecir
- as CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant An
- dreu — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic
-  de Tarragona — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE
+ cante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Mad
+ rid Castilla — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. An
+ tequera CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sa
+ nt Andreu — 19 pts\n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Hue
+ sca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Ma
+ drileño — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàs
+ tic de Tarragona — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15.
+  Algeciras CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE
   Europa — 13 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águila
  s FC — 12 pts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de
   Torremolinos CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19
- . CF Rayo Majadahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG
- \n\n20. CD Teruel — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFo
+ . CF Rayo Majadahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG
+ \n\n20. CD Teruel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFo
  nt: RFEF Marcadores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Estadio Modular - Real Zaragoza
@@ -863,8 +863,8 @@ DTEND;VALUE=DATE:20270222
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:26:ad88a6baf8530aeb@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:CE Europa - Juventud de Torremolinos CF · Horari per confirmar
 DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  mada (font secundària): 28/02/2027 17:00\nCompetició: Primera Federació
@@ -875,21 +875,21 @@ DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  cón — 25 pts\n   14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Cartagen
  a — 25 pts\n   14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24
   pts\n   14 PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23
-  pts\n   13 PJ · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF — 22 p
+  pts\n   14 PJ · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF — 22 p
  ts\n   14 PJ · 6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Alicante CF
-  — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequera CF —
-  20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid Castill
- a — 19 pts\n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Huesca —
-  18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Madrileñ
- o — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algeciras CF
-  — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant Andreu
-  — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic de T
- arragona — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Euro
- pa — 13 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC
+  — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Madrid Cas
+ tilla — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. Antequera
+  CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sant Andr
+ eu — 19 pts\n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Huesca —
+  18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Madrileñ
+ o — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de
+  Tarragona — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15. Algec
+ iras CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europ
+ a — 13 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC
   — 12 pts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Tor
  remolinos CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF
-  Rayo Majadahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n2
- 0. CD Teruel — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: R
+  Rayo Majadahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n2
+ 0. CD Teruel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: R
  FEF Marcadores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Nou Sardenya
@@ -898,8 +898,8 @@ DTEND;VALUE=DATE:20270301
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:27:4a8f316815698cb7@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:Atlético Madrileño - CE Europa · Horari per confirmar
 DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  mada (font secundària): 07/03/2027 17:00\nCompetició: Primera Federació
@@ -910,22 +910,22 @@ DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
   · 1 P · +14 DG\n\n3. AD Alcorcón — 25 pts\n   14 PJ · 6 G · 7 E ·
   1 P · +11 DG\n\n4. FC Cartagena — 25 pts\n   14 PJ · 7 G · 4 E · 3
   P · +8 DG\n\n5. UD Ibiza — 24 pts\n   14 PJ · 7 G · 3 E · 4 P · +1
- 0 DG\n\n6. Real Murcia CF — 23 pts\n   13 PJ · 7 G · 2 E · 4 P · +5
+ 0 DG\n\n6. Real Murcia CF — 23 pts\n   14 PJ · 7 G · 2 E · 5 P · +3
   DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ · 6 G · 4 E · 4 P · +0 DG
  \n\n8. Hércules de Alicante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5 P
-  · -1 DG\n\n9. Antequera CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P ·
-  +3 DG\n\n10. Real Madrid Castilla — 19 pts\n   13 PJ · 5 G · 4 E · 4
-  P · +1 DG\n\n11. SD Huesca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P ·
-  -3 DG\n\n12. Atlético Madrileño — 17 pts\n   14 PJ · 4 G · 5 E · 5
-  P · +0 DG\n\n13. Algeciras CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P
-  · -3 DG\n\n14. UE Sant Andreu — 16 pts\n   13 PJ · 4 G · 4 E · 5 P
-  · +1 DG\n\n15. Gimnàstic de Tarragona — 16 pts\n   13 PJ · 4 G · 4
-  E · 5 P · -2 DG\n\n16. CE Europa — 13 pts\n   14 PJ · 4 G · 1 E ·
+  · -1 DG\n\n9. Real Madrid Castilla — 20 pts\n   14 PJ · 5 G · 5 E ·
+  4 P · +1 DG\n\n10. Antequera CF — 20 pts\n   14 PJ · 5 G · 5 E · 4
+  P · +3 DG\n\n11. UE Sant Andreu — 19 pts\n   14 PJ · 5 G · 4 E · 5
+  P · +3 DG\n\n12. SD Huesca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P ·
+  -3 DG\n\n13. Atlético Madrileño — 17 pts\n   14 PJ · 4 G · 5 E · 5
+  P · +0 DG\n\n14. Gimnàstic de Tarragona — 17 pts\n   14 PJ · 4 G ·
+  5 E · 5 P · -2 DG\n\n15. Algeciras CF — 17 pts\n   14 PJ · 5 G · 2
+  E · 7 P · -3 DG\n\n16. CE Europa — 13 pts\n   14 PJ · 4 G · 1 E ·
   9 P · -14 DG\n\n17. Águilas FC — 12 pts\n   14 PJ · 2 G · 6 E · 6
   P · -9 DG\n\n18. Juventud de Torremolinos CF — 11 pts\n   14 PJ · 2 G
-  · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majadahonda — 7 pts\n   13 PJ ·
-  2 G · 1 E · 10 P · -10 DG\n\n20. CD Teruel — 7 pts\n   13 PJ · 1 G
-  · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcadores · marcadores.rfef.es
+  · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majadahonda — 8 pts\n   14 PJ ·
+  2 G · 2 E · 10 P · -10 DG\n\n20. CD Teruel — 8 pts\n   14 PJ · 1 G
+  · 5 E · 8 P · -15 DG\n\nFont: RFEF Marcadores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Estadio Atlético de Madrid CD Alcalá de Henares
 DTSTART;VALUE=DATE:20270307
@@ -933,8 +933,8 @@ DTEND;VALUE=DATE:20270308
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:28:f995251d36c5ac4f@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:CE Europa - FC Cartagena · Horari per confirmar
 DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  mada (font secundària): 14/03/2027 17:00\nCompetició: Primera Federació
@@ -944,23 +944,23 @@ DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
   pts\n   14 PJ · 7 G · 6 E · 1 P · +14 DG\n\n3. AD Alcorcón — 25 p
  ts\n   14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Cartagena — 25 pts
  \n   14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24 pts\n   14
-  PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   13
-  PJ · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ
+  PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   14
+  PJ · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ
   · 6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Alicante CF — 21 pts\n
-    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequera CF — 20 pts\n   1
- 4 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid Castilla — 19 pts
- \n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Huesca — 18 pts\n   1
- 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Madrileño — 17 pts
- \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algeciras CF — 17 pts\n
-    14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant Andreu — 16 pts\n
-    13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic de Tarragona —
-  16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Europa — 13 p
- ts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 pts
- \n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos C
- F — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majad
- ahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n20. CD Terue
- l — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcado
- res · marcadores.rfef.es
+    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Madrid Castilla — 20 p
+ ts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. Antequera CF — 20 pts
+ \n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sant Andreu — 19 pts
+ \n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Huesca — 18 pts\n   1
+ 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Madrileño — 17 pts
+ \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de Tarragona
+  — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15. Algeciras CF
+  — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europa — 1
+ 3 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 p
+ ts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos
+  CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Maj
+ adahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n20. CD Ter
+ uel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: RFEF Marca
+ dores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Nou Sardenya
 DTSTART;VALUE=DATE:20270314
@@ -968,8 +968,8 @@ DTEND;VALUE=DATE:20270315
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:29:4d596758bb5ed1b5@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:UE Sant Andreu - CE Europa · Horari per confirmar
 DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  mada (font secundària): 21/03/2027 17:00\nCompetició: Primera Federació
@@ -980,21 +980,21 @@ DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  lcorcón — 25 pts\n   14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Car
  tagena — 25 pts\n   14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza
   — 24 pts\n   14 PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF
-  — 23 pts\n   13 PJ · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF
+  — 23 pts\n   14 PJ · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF
   — 22 pts\n   14 PJ · 6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Ali
- cante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequer
- a CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid
-  Castilla — 19 pts\n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Hue
- sca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Ma
- drileño — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algecir
- as CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant An
- dreu — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic
-  de Tarragona — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE
+ cante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Mad
+ rid Castilla — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. An
+ tequera CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sa
+ nt Andreu — 19 pts\n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Hue
+ sca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Ma
+ drileño — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàs
+ tic de Tarragona — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15.
+  Algeciras CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE
   Europa — 13 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águila
  s FC — 12 pts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de
   Torremolinos CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19
- . CF Rayo Majadahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG
- \n\n20. CD Teruel — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFo
+ . CF Rayo Majadahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG
+ \n\n20. CD Teruel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFo
  nt: RFEF Marcadores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Camp Municipal Narcís Sala
@@ -1003,8 +1003,8 @@ DTEND;VALUE=DATE:20270322
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:30:3f4b03914b5451e4@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:CE Europa - UD Ibiza · Horari per confirmar
 DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  mada (font secundària): 28/03/2027 17:00\nCompetició: Primera Federació
@@ -1014,23 +1014,23 @@ DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  \n   14 PJ · 7 G · 6 E · 1 P · +14 DG\n\n3. AD Alcorcón — 25 pts\n
     14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Cartagena — 25 pts\n
     14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24 pts\n   14 PJ
-  · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   13 PJ
-  · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ ·
+  · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   14 PJ
+  · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ ·
   6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Alicante CF — 21 pts\n
-    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequera CF — 20 pts\n   1
- 4 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid Castilla — 19 pts
- \n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Huesca — 18 pts\n   1
- 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Madrileño — 17 pts
- \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algeciras CF — 17 pts\n
-    14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant Andreu — 16 pts\n
-    13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic de Tarragona —
-  16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Europa — 13 p
- ts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 pts
- \n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos C
- F — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majad
- ahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n20. CD Terue
- l — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcado
- res · marcadores.rfef.es
+    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Madrid Castilla — 20 p
+ ts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. Antequera CF — 20 pts
+ \n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sant Andreu — 19 pts
+ \n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Huesca — 18 pts\n   1
+ 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Madrileño — 17 pts
+ \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de Tarragona
+  — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15. Algeciras CF
+  — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europa — 1
+ 3 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 p
+ ts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos
+  CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Maj
+ adahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n20. CD Ter
+ uel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: RFEF Marca
+ dores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Nou Sardenya
 DTSTART;VALUE=DATE:20270328
@@ -1038,8 +1038,8 @@ DTEND;VALUE=DATE:20270329
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:31:0bdd74350e95bce1@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:CE Europa - SD Huesca · Horari per confirmar
 DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  mada (font secundària): 04/04/2027 17:00\nCompetició: Primera Federació
@@ -1049,23 +1049,23 @@ DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  \n   14 PJ · 7 G · 6 E · 1 P · +14 DG\n\n3. AD Alcorcón — 25 pts\n
     14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Cartagena — 25 pts\n
     14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24 pts\n   14 PJ
-  · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   13 PJ
-  · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ ·
+  · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   14 PJ
+  · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ ·
   6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Alicante CF — 21 pts\n
-    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequera CF — 20 pts\n   1
- 4 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid Castilla — 19 pts
- \n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Huesca — 18 pts\n   1
- 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Madrileño — 17 pts
- \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algeciras CF — 17 pts\n
-    14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant Andreu — 16 pts\n
-    13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic de Tarragona —
-  16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Europa — 13 p
- ts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 pts
- \n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos C
- F — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majad
- ahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n20. CD Terue
- l — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcado
- res · marcadores.rfef.es
+    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Madrid Castilla — 20 p
+ ts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. Antequera CF — 20 pts
+ \n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sant Andreu — 19 pts
+ \n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Huesca — 18 pts\n   1
+ 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Madrileño — 17 pts
+ \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de Tarragona
+  — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15. Algeciras CF
+  — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europa — 1
+ 3 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 p
+ ts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos
+  CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Maj
+ adahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n20. CD Ter
+ uel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: RFEF Marca
+ dores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Nou Sardenya
 DTSTART;VALUE=DATE:20270404
@@ -1073,8 +1073,8 @@ DTEND;VALUE=DATE:20270405
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:32:603188ee5c66602e@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:Gimnàstic de Tarragona - CE Europa · Horari per confirmar
 DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  mada (font secundària): 11/04/2027 17:00\nCompetició: Primera Federació
@@ -1085,21 +1085,21 @@ DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
   AD Alcorcón — 25 pts\n   14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC
   Cartagena — 25 pts\n   14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibi
  za — 24 pts\n   14 PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia C
- F — 23 pts\n   13 PJ · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF
+ F — 23 pts\n   14 PJ · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF
   — 22 pts\n   14 PJ · 6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Ali
- cante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequer
- a CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid
-  Castilla — 19 pts\n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Hue
- sca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Ma
- drileño — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algecir
- as CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant An
- dreu — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic
-  de Tarragona — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE
+ cante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Mad
+ rid Castilla — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. An
+ tequera CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sa
+ nt Andreu — 19 pts\n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Hue
+ sca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Ma
+ drileño — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàs
+ tic de Tarragona — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15.
+  Algeciras CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE
   Europa — 13 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águila
  s FC — 12 pts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de
   Torremolinos CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19
- . CF Rayo Majadahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG
- \n\n20. CD Teruel — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFo
+ . CF Rayo Majadahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG
+ \n\n20. CD Teruel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFo
  nt: RFEF Marcadores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Nou Estadi Costa Daurada
@@ -1108,8 +1108,8 @@ DTEND;VALUE=DATE:20270412
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:33:75964b8b14072dc2@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:Villarreal CF "B" - CE Europa · Horari per confirmar
 DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  mada (font secundària): 18/04/2027 17:00\nCompetició: Primera Federació
@@ -1120,21 +1120,21 @@ DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
   · +14 DG\n\n3. AD Alcorcón — 25 pts\n   14 PJ · 6 G · 7 E · 1 P ·
   +11 DG\n\n4. FC Cartagena — 25 pts\n   14 PJ · 7 G · 4 E · 3 P · +8
   DG\n\n5. UD Ibiza — 24 pts\n   14 PJ · 7 G · 3 E · 4 P · +10 DG\n\n
- 6. Real Murcia CF — 23 pts\n   13 PJ · 7 G · 2 E · 4 P · +5 DG\n\n7.
+ 6. Real Murcia CF — 23 pts\n   14 PJ · 7 G · 2 E · 5 P · +3 DG\n\n7.
   Real Jaén CF — 22 pts\n   14 PJ · 6 G · 4 E · 4 P · +0 DG\n\n8. H
  ércules de Alicante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG
- \n\n9. Antequera CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n
- 10. Real Madrid Castilla — 19 pts\n   13 PJ · 5 G · 4 E · 4 P · +1 D
- G\n\n11. SD Huesca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n1
- 2. Atlético Madrileño — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG
- \n\n13. Algeciras CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n
- \n14. UE Sant Andreu — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · +1 DG\n
- \n15. Gimnàstic de Tarragona — 16 pts\n   13 PJ · 4 G · 4 E · 5 P ·
-  -2 DG\n\n16. CE Europa — 13 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 D
+ \n\n9. Real Madrid Castilla — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +
+ 1 DG\n\n10. Antequera CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 D
+ G\n\n11. UE Sant Andreu — 19 pts\n   14 PJ · 5 G · 4 E · 5 P · +3 DG
+ \n\n12. SD Huesca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13
+ . Atlético Madrileño — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG
+ \n\n14. Gimnàstic de Tarragona — 17 pts\n   14 PJ · 4 G · 5 E · 5 P
+  · -2 DG\n\n15. Algeciras CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P ·
+  -3 DG\n\n16. CE Europa — 13 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 D
  G\n\n17. Águilas FC — 12 pts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n
  \n18. Juventud de Torremolinos CF — 11 pts\n   14 PJ · 2 G · 5 E · 7
-  P · -11 DG\n\n19. CF Rayo Majadahonda — 7 pts\n   13 PJ · 2 G · 1 E
-  · 10 P · -10 DG\n\n20. CD Teruel — 7 pts\n   13 PJ · 1 G · 4 E · 8
+  P · -11 DG\n\n19. CF Rayo Majadahonda — 8 pts\n   14 PJ · 2 G · 2 E
+  · 10 P · -10 DG\n\n20. CD Teruel — 8 pts\n   14 PJ · 1 G · 5 E · 8
   P · -15 DG\n\nFont: RFEF Marcadores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Cdad. Dva. José Manuel Llaneza - Mini Estadi
@@ -1143,8 +1143,8 @@ DTEND;VALUE=DATE:20270419
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:34:7afa4c684aa9bfbf@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:CE Europa - AD Alcorcón · Horari per confirmar
 DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  mada (font secundària): 25/04/2027 17:00\nCompetició: Primera Federació
@@ -1154,23 +1154,23 @@ DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
   pts\n   14 PJ · 7 G · 6 E · 1 P · +14 DG\n\n3. AD Alcorcón — 25 p
  ts\n   14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Cartagena — 25 pts
  \n   14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24 pts\n   14
-  PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   13
-  PJ · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ
+  PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   14
+  PJ · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ
   · 6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Alicante CF — 21 pts\n
-    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequera CF — 20 pts\n   1
- 4 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid Castilla — 19 pts
- \n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Huesca — 18 pts\n   1
- 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Madrileño — 17 pts
- \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algeciras CF — 17 pts\n
-    14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant Andreu — 16 pts\n
-    13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic de Tarragona —
-  16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Europa — 13 p
- ts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 pts
- \n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos C
- F — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majad
- ahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n20. CD Terue
- l — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcado
- res · marcadores.rfef.es
+    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Madrid Castilla — 20 p
+ ts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. Antequera CF — 20 pts
+ \n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sant Andreu — 19 pts
+ \n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Huesca — 18 pts\n   1
+ 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Madrileño — 17 pts
+ \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de Tarragona
+  — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15. Algeciras CF
+  — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europa — 1
+ 3 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 p
+ ts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos
+  CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Maj
+ adahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n20. CD Ter
+ uel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: RFEF Marca
+ dores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Nou Sardenya
 DTSTART;VALUE=DATE:20270425
@@ -1178,8 +1178,8 @@ DTEND;VALUE=DATE:20270426
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:35:e71f28714fa6fbac@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:CD Teruel - CE Europa · Horari per confirmar
 DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  mada (font secundària): 02/05/2027 17:00\nCompetició: Primera Federació
@@ -1189,23 +1189,23 @@ DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  ts\n   14 PJ · 7 G · 6 E · 1 P · +14 DG\n\n3. AD Alcorcón — 25 pts
  \n   14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Cartagena — 25 pts\n
     14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24 pts\n   14 PJ
-  · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   13 PJ
-  · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ ·
+  · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   14 PJ
+  · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ ·
   6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Alicante CF — 21 pts\n
-    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequera CF — 20 pts\n   1
- 4 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid Castilla — 19 pts
- \n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Huesca — 18 pts\n   1
- 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Madrileño — 17 pts
- \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algeciras CF — 17 pts\n
-    14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant Andreu — 16 pts\n
-    13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic de Tarragona —
-  16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Europa — 13 p
- ts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 pts
- \n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos C
- F — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majad
- ahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n20. CD Terue
- l — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcado
- res · marcadores.rfef.es
+    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Madrid Castilla — 20 p
+ ts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. Antequera CF — 20 pts
+ \n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sant Andreu — 19 pts
+ \n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Huesca — 18 pts\n   1
+ 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Madrileño — 17 pts
+ \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de Tarragona
+  — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15. Algeciras CF
+  — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europa — 1
+ 3 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 p
+ ts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos
+  CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Maj
+ adahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n20. CD Ter
+ uel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: RFEF Marca
+ dores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Campo Pinilla
 DTSTART;VALUE=DATE:20270502
@@ -1213,8 +1213,8 @@ DTEND;VALUE=DATE:20270503
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:36:4ed8741f9fa698f5@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:CE Europa - Antequera CF · Horari per confirmar
 DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  mada (font secundària): 09/05/2027 17:00\nCompetició: Primera Federació
@@ -1224,23 +1224,23 @@ DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
   pts\n   14 PJ · 7 G · 6 E · 1 P · +14 DG\n\n3. AD Alcorcón — 25 p
  ts\n   14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Cartagena — 25 pts
  \n   14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24 pts\n   14
-  PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   13
-  PJ · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ
+  PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23 pts\n   14
+  PJ · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF — 22 pts\n   14 PJ
   · 6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Alicante CF — 21 pts\n
-    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequera CF — 20 pts\n   1
- 4 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid Castilla — 19 pts
- \n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Huesca — 18 pts\n   1
- 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Madrileño — 17 pts
- \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algeciras CF — 17 pts\n
-    14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant Andreu — 16 pts\n
-    13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic de Tarragona —
-  16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Europa — 13 p
- ts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 pts
- \n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos C
- F — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Majad
- ahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n20. CD Terue
- l — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: RFEF Marcado
- res · marcadores.rfef.es
+    14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Madrid Castilla — 20 p
+ ts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. Antequera CF — 20 pts
+ \n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sant Andreu — 19 pts
+ \n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Huesca — 18 pts\n   1
+ 4 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Madrileño — 17 pts
+ \n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de Tarragona
+  — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15. Algeciras CF
+  — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europa — 1
+ 3 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC — 12 p
+ ts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Torremolinos
+  CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF Rayo Maj
+ adahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n20. CD Ter
+ uel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: RFEF Marca
+ dores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Nou Sardenya
 DTSTART;VALUE=DATE:20270509
@@ -1248,8 +1248,8 @@ DTEND;VALUE=DATE:20270510
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:37:5c7666445ecbc891@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:Real Jaén CF - CE Europa · Horari per confirmar
 DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  mada (font secundària): 16/05/2027 17:00\nCompetició: Primera Federació
@@ -1260,21 +1260,21 @@ DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
   Alcorcón — 25 pts\n   14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Ca
  rtagena — 25 pts\n   14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza
   — 24 pts\n   14 PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF
-  — 23 pts\n   13 PJ · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF
+  — 23 pts\n   14 PJ · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF
   — 22 pts\n   14 PJ · 6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Ali
- cante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequer
- a CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid
-  Castilla — 19 pts\n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Hue
- sca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Ma
- drileño — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algecir
- as CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant An
- dreu — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic
-  de Tarragona — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE
+ cante CF — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Mad
+ rid Castilla — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. An
+ tequera CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sa
+ nt Andreu — 19 pts\n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Hue
+ sca — 18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Ma
+ drileño — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàs
+ tic de Tarragona — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15.
+  Algeciras CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE
   Europa — 13 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águila
  s FC — 12 pts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de
   Torremolinos CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19
- . CF Rayo Majadahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG
- \n\n20. CD Teruel — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFo
+ . CF Rayo Majadahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG
+ \n\n20. CD Teruel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFo
  nt: RFEF Marcadores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Estadio Municipal de la Victoria
@@ -1283,8 +1283,8 @@ DTEND;VALUE=DATE:20270517
 END:VEVENT
 BEGIN:VEVENT
 UID:europa:20262027:38:980110f517ca130c@europa-calendar
-DTSTAMP:20261129T132704Z
-SEQUENCE:1795958824
+DTSTAMP:20261130T153227Z
+SEQUENCE:1796052747
 SUMMARY:CE Europa - Real Madrid Castilla · Horari per confirmar
 DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
  mada (font secundària): 23/05/2027 17:00\nCompetició: Primera Federació
@@ -1295,21 +1295,21 @@ DESCRIPTION:Hora del partit encara per confirmar.\nHora candidata no confir
   — 25 pts\n   14 PJ · 6 G · 7 E · 1 P · +11 DG\n\n4. FC Cartagena
   — 25 pts\n   14 PJ · 7 G · 4 E · 3 P · +8 DG\n\n5. UD Ibiza — 24
   pts\n   14 PJ · 7 G · 3 E · 4 P · +10 DG\n\n6. Real Murcia CF — 23
-  pts\n   13 PJ · 7 G · 2 E · 4 P · +5 DG\n\n7. Real Jaén CF — 22 p
+  pts\n   14 PJ · 7 G · 2 E · 5 P · +3 DG\n\n7. Real Jaén CF — 22 p
  ts\n   14 PJ · 6 G · 4 E · 4 P · +0 DG\n\n8. Hércules de Alicante CF
-  — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Antequera CF —
-  20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n10. Real Madrid Castill
- a — 19 pts\n   13 PJ · 5 G · 4 E · 4 P · +1 DG\n\n11. SD Huesca —
-  18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n12. Atlético Madrileñ
- o — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n13. Algeciras CF
-  — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n14. UE Sant Andreu
-  — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · +1 DG\n\n15. Gimnàstic de T
- arragona — 16 pts\n   13 PJ · 4 G · 4 E · 5 P · -2 DG\n\n16. CE Euro
- pa — 13 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC
+  — 21 pts\n   14 PJ · 6 G · 3 E · 5 P · -1 DG\n\n9. Real Madrid Cas
+ tilla — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +1 DG\n\n10. Antequera
+  CF — 20 pts\n   14 PJ · 5 G · 5 E · 4 P · +3 DG\n\n11. UE Sant Andr
+ eu — 19 pts\n   14 PJ · 5 G · 4 E · 5 P · +3 DG\n\n12. SD Huesca —
+  18 pts\n   14 PJ · 4 G · 6 E · 4 P · -3 DG\n\n13. Atlético Madrileñ
+ o — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · +0 DG\n\n14. Gimnàstic de
+  Tarragona — 17 pts\n   14 PJ · 4 G · 5 E · 5 P · -2 DG\n\n15. Algec
+ iras CF — 17 pts\n   14 PJ · 5 G · 2 E · 7 P · -3 DG\n\n16. CE Europ
+ a — 13 pts\n   14 PJ · 4 G · 1 E · 9 P · -14 DG\n\n17. Águilas FC
   — 12 pts\n   14 PJ · 2 G · 6 E · 6 P · -9 DG\n\n18. Juventud de Tor
  remolinos CF — 11 pts\n   14 PJ · 2 G · 5 E · 7 P · -11 DG\n\n19. CF
-  Rayo Majadahonda — 7 pts\n   13 PJ · 2 G · 1 E · 10 P · -10 DG\n\n2
- 0. CD Teruel — 7 pts\n   13 PJ · 1 G · 4 E · 8 P · -15 DG\n\nFont: R
+  Rayo Majadahonda — 8 pts\n   14 PJ · 2 G · 2 E · 10 P · -10 DG\n\n2
+ 0. CD Teruel — 8 pts\n   14 PJ · 1 G · 5 E · 8 P · -15 DG\n\nFont: R
  FEF Marcadores · marcadores.rfef.es
 STATUS:CONFIRMED
 LOCATION:Nou Sardenya
