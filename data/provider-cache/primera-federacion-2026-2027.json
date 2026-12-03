@@ -318,7 +318,7 @@
     "round_name": null,
     "round_number": 17,
     "season": "2026/2027",
-    "secondary_candidate_time": "2026-12-20T17:00:00+01:00",
+    "secondary_candidate_time": "2026-12-20T18:00:00+01:00",
     "source_game_id": null,
     "source_identifiers": {
       "competition_id": "33836088",
@@ -1297,7 +1297,7 @@
   },
   {
     "away": "Hércules de Alicante CF",
-    "away_score": 1,
+    "away_score": 2,
     "competition_key": "primera-federacion",
     "competition_name": "Primera Federació · Grup 2",
     "home": "CE Europa",
@@ -1307,10 +1307,10 @@
     "provenance": {
       "date": "rfef_official_schedule",
       "identity": "rfef_baseline",
-      "score": "cache",
+      "score": "rfef_live",
       "secondary_crosscheck": "secondary",
       "stadium": "known_europa_home_venue",
-      "status": "cache",
+      "status": "rfef_live",
       "time": "rfef_official_schedule"
     },
     "round_name": null,
