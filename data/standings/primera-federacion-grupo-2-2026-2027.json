@@ -1,7 +1,7 @@
 {
   "competition": "Primera Federación",
   "group": "Grupo 2",
-  "retrieved_at": "2026-12-04T06:15:56.833106+01:00",
+  "retrieved_at": "2026-12-05T14:24:23.079870+01:00",
   "rows": [
     {
       "drawn": 4,
@@ -16,25 +16,25 @@
       "won": 9
     },
     {
-      "drawn": 6,
+      "drawn": 7,
       "goal_difference": 14,
       "goals_against": 18,
       "goals_for": 32,
       "lost": 1,
-      "played": 14,
-      "points": 27,
+      "played": 15,
+      "points": 28,
       "position": 2,
       "team": "Villarreal CF \"B\"",
       "won": 7
     },
     {
-      "drawn": 7,
+      "drawn": 8,
       "goal_difference": 11,
       "goals_against": 15,
       "goals_for": 26,
       "lost": 1,
-      "played": 14,
-      "points": 25,
+      "played": 15,
+      "points": 26,
       "position": 3,
       "team": "AD Alcorcón",
       "won": 6
