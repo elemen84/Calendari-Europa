@@ -1,19 +1,19 @@
 {
   "competition": "Primera Federación",
   "group": "Grupo 2",
-  "retrieved_at": "2026-12-07T16:29:28.172602+01:00",
+  "retrieved_at": "2026-12-08T16:33:10.216862+01:00",
   "rows": [
     {
       "drawn": 4,
-      "goal_difference": 15,
+      "goal_difference": 16,
       "goals_against": 13,
-      "goals_for": 28,
+      "goals_for": 29,
       "lost": 1,
-      "played": 14,
-      "points": 31,
+      "played": 15,
+      "points": 34,
       "position": 1,
       "team": "Real Zaragoza",
-      "won": 9
+      "won": 10
     },
     {
       "drawn": 7,
@@ -197,11 +197,11 @@
     },
     {
       "drawn": 6,
-      "goal_difference": -9,
-      "goals_against": 22,
+      "goal_difference": -10,
+      "goals_against": 23,
       "goals_for": 13,
-      "lost": 6,
-      "played": 14,
+      "lost": 7,
+      "played": 15,
       "points": 12,
       "position": 17,
       "team": "Águilas FC",
