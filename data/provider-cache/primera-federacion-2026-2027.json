@@ -1025,8 +1025,7 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "secondary_candidate_time": "secondary",
-      "stadium": "rfef_live",
-      "status": "rfef_live"
+      "stadium": "cache"
     },
     "round_name": null,
     "round_number": 32,
@@ -1046,7 +1045,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
+    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
     "start_date": "2027-04-11",
     "start_datetime": null,
     "status": "scheduled",

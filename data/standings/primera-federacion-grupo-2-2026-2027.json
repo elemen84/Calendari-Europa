@@ -1,7 +1,7 @@
 {
   "competition": "Primera Federación",
   "group": "Grupo 2",
-  "retrieved_at": "2026-12-11T21:57:42.806037+01:00",
+  "retrieved_at": "2026-12-12T20:43:01.395955+01:00",
   "rows": [
     {
       "drawn": 4,
@@ -16,6 +16,30 @@
       "won": 10
     },
     {
+      "drawn": 4,
+      "goal_difference": 12,
+      "goals_against": 16,
+      "goals_for": 28,
+      "lost": 3,
+      "played": 16,
+      "points": 31,
+      "position": 2,
+      "team": "FC Cartagena",
+      "won": 9
+    },
+    {
+      "drawn": 8,
+      "goal_difference": 17,
+      "goals_against": 15,
+      "goals_for": 32,
+      "lost": 1,
+      "played": 16,
+      "points": 29,
+      "position": 3,
+      "team": "AD Alcorcón",
+      "won": 7
+    },
+    {
       "drawn": 7,
       "goal_difference": 14,
       "goals_against": 18,
@@ -23,21 +47,9 @@
       "lost": 1,
       "played": 15,
       "points": 28,
-      "position": 2,
+      "position": 4,
       "team": "Villarreal CF \"B\"",
       "won": 7
-    },
-    {
-      "drawn": 4,
-      "goal_difference": 11,
-      "goals_against": 16,
-      "goals_for": 27,
-      "lost": 3,
-      "played": 15,
-      "points": 28,
-      "position": 3,
-      "team": "FC Cartagena",
-      "won": 8
     },
     {
       "drawn": 3,
@@ -47,21 +59,9 @@
       "lost": 4,
       "played": 15,
       "points": 27,
-      "position": 4,
+      "position": 5,
       "team": "UD Ibiza",
       "won": 8
-    },
-    {
-      "drawn": 8,
-      "goal_difference": 11,
-      "goals_against": 15,
-      "goals_for": 26,
-      "lost": 1,
-      "played": 15,
-      "points": 26,
-      "position": 5,
-      "team": "AD Alcorcón",
-      "won": 6
     },
     {
       "drawn": 2,
@@ -89,11 +89,11 @@
     },
     {
       "drawn": 4,
-      "goal_difference": 6,
-      "goals_against": 17,
+      "goal_difference": 0,
+      "goals_against": 23,
       "goals_for": 23,
-      "lost": 5,
-      "played": 15,
+      "lost": 6,
+      "played": 16,
       "points": 22,
       "position": 8,
       "team": "UE Sant Andreu",
@@ -149,14 +149,38 @@
     },
     {
       "drawn": 5,
-      "goal_difference": 1,
-      "goals_against": 24,
+      "goal_difference": 0,
+      "goals_against": 25,
       "goals_for": 25,
-      "lost": 5,
-      "played": 15,
+      "lost": 6,
+      "played": 16,
       "points": 20,
       "position": 13,
       "team": "Atlético Madrileño",
+      "won": 5
+    },
+    {
+      "drawn": 1,
+      "goal_difference": -12,
+      "goals_against": 27,
+      "goals_for": 15,
+      "lost": 9,
+      "played": 16,
+      "points": 19,
+      "position": 14,
+      "team": "CE Europa",
+      "won": 6
+    },
+    {
+      "drawn": 3,
+      "goal_difference": -6,
+      "goals_against": 27,
+      "goals_for": 21,
+      "lost": 8,
+      "played": 16,
+      "points": 18,
+      "position": 15,
+      "team": "Algeciras CF",
       "won": 5
     },
     {
@@ -167,33 +191,9 @@
       "lost": 6,
       "played": 15,
       "points": 17,
-      "position": 14,
+      "position": 16,
       "team": "Gimnàstic de Tarragona",
       "won": 4
-    },
-    {
-      "drawn": 2,
-      "goal_difference": -6,
-      "goals_against": 25,
-      "goals_for": 19,
-      "lost": 8,
-      "played": 15,
-      "points": 17,
-      "position": 15,
-      "team": "Algeciras CF",
-      "won": 5
-    },
-    {
-      "drawn": 1,
-      "goal_difference": -13,
-      "goals_against": 27,
-      "goals_for": 14,
-      "lost": 9,
-      "played": 15,
-      "points": 16,
-      "position": 16,
-      "team": "CE Europa",
-      "won": 5
     },
     {
       "drawn": 6,
@@ -208,6 +208,18 @@
       "won": 2
     },
     {
+      "drawn": 6,
+      "goal_difference": -14,
+      "goals_against": 22,
+      "goals_for": 8,
+      "lost": 8,
+      "played": 16,
+      "points": 12,
+      "position": 18,
+      "team": "CD Teruel",
+      "won": 2
+    },
+    {
       "drawn": 2,
       "goal_difference": -9,
       "goals_against": 20,
@@ -215,32 +227,20 @@
       "lost": 11,
       "played": 16,
       "points": 11,
-      "position": 18,
+      "position": 19,
       "team": "CF Rayo Majadahonda",
       "won": 3
     },
     {
       "drawn": 5,
-      "goal_difference": -12,
-      "goals_against": 27,
+      "goal_difference": -13,
+      "goals_against": 28,
       "goals_for": 15,
-      "lost": 8,
-      "played": 15,
-      "points": 11,
-      "position": 19,
-      "team": "Juventud de Torremolinos CF",
-      "won": 2
-    },
-    {
-      "drawn": 5,
-      "goal_difference": -14,
-      "goals_against": 20,
-      "goals_for": 6,
-      "lost": 8,
-      "played": 15,
+      "lost": 9,
+      "played": 16,
       "points": 11,
       "position": 20,
-      "team": "CD Teruel",
+      "team": "Juventud de Torremolinos CF",
       "won": 2
     }
   ],
