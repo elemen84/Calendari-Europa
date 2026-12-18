@@ -364,8 +364,9 @@
     "round_number": 18,
     "season": "2026/2027",
     "secondary_candidate_time": null,
-    "source_game_id": null,
+    "source_game_id": "70695924",
     "source_identifiers": {
+      "cod_acta": "70695924",
       "competition_id": "33836088",
       "group_id": "33836090",
       "primary_id": "1000120",
