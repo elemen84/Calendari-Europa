@@ -1,7 +1,7 @@
 {
   "competition": "Primera Federación",
   "group": "Grupo 2",
-  "retrieved_at": "2026-12-18T11:36:04.477435+01:00",
+  "retrieved_at": "2026-12-19T11:05:29.119193+01:00",
   "rows": [
     {
       "drawn": 4,
@@ -40,6 +40,18 @@
       "won": 7
     },
     {
+      "drawn": 2,
+      "goal_difference": 4,
+      "goals_against": 18,
+      "goals_for": 22,
+      "lost": 6,
+      "played": 17,
+      "points": 29,
+      "position": 4,
+      "team": "Real Murcia CF",
+      "won": 9
+    },
+    {
       "drawn": 7,
       "goal_difference": 12,
       "goals_against": 21,
@@ -47,32 +59,20 @@
       "lost": 2,
       "played": 16,
       "points": 28,
-      "position": 4,
+      "position": 5,
       "team": "Villarreal CF \"B\"",
       "won": 7
     },
     {
       "drawn": 3,
-      "goal_difference": 10,
-      "goals_against": 17,
-      "goals_for": 27,
-      "lost": 5,
-      "played": 16,
-      "points": 27,
-      "position": 5,
-      "team": "UD Ibiza",
-      "won": 8
-    },
-    {
-      "drawn": 2,
-      "goal_difference": 3,
-      "goals_against": 17,
-      "goals_for": 20,
+      "goal_difference": 9,
+      "goals_against": 19,
+      "goals_for": 28,
       "lost": 6,
-      "played": 16,
-      "points": 26,
+      "played": 17,
+      "points": 27,
       "position": 6,
-      "team": "Real Murcia CF",
+      "team": "UD Ibiza",
       "won": 8
     },
     {
@@ -125,13 +125,25 @@
     },
     {
       "drawn": 6,
+      "goal_difference": 0,
+      "goals_against": 26,
+      "goals_for": 26,
+      "lost": 6,
+      "played": 17,
+      "points": 21,
+      "position": 11,
+      "team": "Atlético Madrileño",
+      "won": 5
+    },
+    {
+      "drawn": 6,
       "goal_difference": -1,
       "goals_against": 17,
       "goals_for": 16,
       "lost": 5,
       "played": 16,
       "points": 21,
-      "position": 11,
+      "position": 12,
       "team": "Real Madrid Castilla",
       "won": 5
     },
@@ -143,20 +155,8 @@
       "lost": 5,
       "played": 16,
       "points": 21,
-      "position": 12,
-      "team": "SD Huesca",
-      "won": 5
-    },
-    {
-      "drawn": 5,
-      "goal_difference": 0,
-      "goals_against": 25,
-      "goals_for": 25,
-      "lost": 6,
-      "played": 16,
-      "points": 20,
       "position": 13,
-      "team": "Atlético Madrileño",
+      "team": "SD Huesca",
       "won": 5
     },
     {
@@ -172,13 +172,13 @@
       "won": 6
     },
     {
-      "drawn": 3,
+      "drawn": 4,
       "goal_difference": -6,
-      "goals_against": 27,
-      "goals_for": 21,
+      "goals_against": 28,
+      "goals_for": 22,
       "lost": 8,
-      "played": 16,
-      "points": 18,
+      "played": 17,
+      "points": 19,
       "position": 15,
       "team": "Algeciras CF",
       "won": 5
