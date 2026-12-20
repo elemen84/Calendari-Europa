@@ -1,19 +1,31 @@
 {
   "competition": "Primera Federación",
   "group": "Grupo 2",
-  "retrieved_at": "2026-12-19T11:05:29.119193+01:00",
+  "retrieved_at": "2026-12-20T11:11:07.855726+01:00",
   "rows": [
     {
       "drawn": 4,
-      "goal_difference": 18,
+      "goal_difference": 23,
       "goals_against": 13,
-      "goals_for": 31,
+      "goals_for": 36,
       "lost": 1,
-      "played": 16,
-      "points": 37,
+      "played": 17,
+      "points": 40,
       "position": 1,
       "team": "Real Zaragoza",
-      "won": 11
+      "won": 12
+    },
+    {
+      "drawn": 8,
+      "goal_difference": 21,
+      "goals_against": 15,
+      "goals_for": 36,
+      "lost": 1,
+      "played": 17,
+      "points": 32,
+      "position": 2,
+      "team": "AD Alcorcón",
+      "won": 8
     },
     {
       "drawn": 4,
@@ -23,21 +35,9 @@
       "lost": 3,
       "played": 16,
       "points": 31,
-      "position": 2,
+      "position": 3,
       "team": "FC Cartagena",
       "won": 9
-    },
-    {
-      "drawn": 8,
-      "goal_difference": 17,
-      "goals_against": 15,
-      "goals_for": 32,
-      "lost": 1,
-      "played": 16,
-      "points": 29,
-      "position": 3,
-      "team": "AD Alcorcón",
-      "won": 7
     },
     {
       "drawn": 2,
@@ -77,11 +77,11 @@
     },
     {
       "drawn": 3,
-      "goal_difference": -2,
-      "goals_against": 19,
+      "goal_difference": -7,
+      "goals_against": 24,
       "goals_for": 17,
-      "lost": 6,
-      "played": 16,
+      "lost": 7,
+      "played": 17,
       "points": 24,
       "position": 7,
       "team": "Hércules de Alicante CF",
@@ -101,11 +101,11 @@
     },
     {
       "drawn": 5,
-      "goal_difference": -2,
-      "goals_against": 28,
-      "goals_for": 26,
-      "lost": 5,
-      "played": 16,
+      "goal_difference": -3,
+      "goals_against": 30,
+      "goals_for": 27,
+      "lost": 6,
+      "played": 17,
       "points": 23,
       "position": 9,
       "team": "Real Jaén CF",
@@ -208,6 +208,18 @@
       "won": 3
     },
     {
+      "drawn": 5,
+      "goal_difference": -12,
+      "goals_against": 29,
+      "goals_for": 17,
+      "lost": 9,
+      "played": 17,
+      "points": 14,
+      "position": 18,
+      "team": "Juventud de Torremolinos CF",
+      "won": 3
+    },
+    {
       "drawn": 6,
       "goal_difference": -14,
       "goals_against": 22,
@@ -215,33 +227,21 @@
       "lost": 8,
       "played": 16,
       "points": 12,
-      "position": 18,
+      "position": 19,
       "team": "CD Teruel",
       "won": 2
     },
     {
       "drawn": 2,
-      "goal_difference": -9,
-      "goals_against": 20,
-      "goals_for": 11,
-      "lost": 11,
-      "played": 16,
-      "points": 11,
-      "position": 19,
-      "team": "CF Rayo Majadahonda",
-      "won": 3
-    },
-    {
-      "drawn": 5,
       "goal_difference": -13,
-      "goals_against": 28,
-      "goals_for": 15,
-      "lost": 9,
-      "played": 16,
+      "goals_against": 24,
+      "goals_for": 11,
+      "lost": 12,
+      "played": 17,
       "points": 11,
       "position": 20,
-      "team": "Juventud de Torremolinos CF",
-      "won": 2
+      "team": "CF Rayo Majadahonda",
+      "won": 3
     }
   ],
   "season": "2026/2027",
