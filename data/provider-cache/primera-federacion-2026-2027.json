@@ -11,16 +11,18 @@
     "provenance": {
       "date": "rfef_live",
       "identity": "rfef_baseline",
-      "secondary_candidate_time": "secondary",
-      "stadium": "cache",
+      "secondary_crosscheck": "secondary",
+      "stadium": "rfef_live",
+      "status": "rfef_live",
       "time": "rfef_live"
     },
     "round_name": null,
     "round_number": 10,
     "season": "2026/2027",
-    "secondary_candidate_time": "2026-10-30T21:00:00+01:00",
-    "source_game_id": null,
+    "secondary_candidate_time": null,
+    "source_game_id": "70695841",
     "source_identifiers": {
+      "cod_acta": "70695841",
       "competition_id": "33836088",
       "group_id": "33836090",
       "primary_id": "1000120",
@@ -33,7 +35,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2026-10-30",
     "start_datetime": "2026-10-30T21:00:00+01:00",
     "status": "scheduled",
@@ -53,17 +55,18 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "score": "cache",
-      "secondary_candidate_time": "secondary",
-      "stadium": "cache",
+      "secondary_crosscheck": "secondary",
+      "stadium": "known_europa_home_venue",
       "status": "cache",
       "time": "rfef_live"
     },
     "round_name": null,
     "round_number": 11,
     "season": "2026/2027",
-    "secondary_candidate_time": "2026-11-08T12:00:00+01:00",
-    "source_game_id": null,
+    "secondary_candidate_time": null,
+    "source_game_id": "70695851",
     "source_identifiers": {
+      "cod_acta": "70695851",
       "competition_id": "33836088",
       "group_id": "33836090",
       "primary_id": "1000120",
@@ -76,7 +79,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2026-11-08",
     "start_datetime": "2026-11-08T12:00:00+01:00",
     "status": "completed",
@@ -95,16 +98,18 @@
     "provenance": {
       "date": "rfef_live",
       "identity": "rfef_baseline",
-      "secondary_candidate_time": "secondary",
-      "stadium": "cache",
+      "stadium": "rfef_live",
+      "status": "rfef_live",
       "time": "rfef_live"
     },
     "round_name": null,
     "round_number": 12,
     "season": "2026/2027",
-    "secondary_candidate_time": "2026-11-14T18:30:00+01:00",
-    "source_game_id": null,
+    "secondary_candidate_time": null,
+    "source_game_id": "70695859",
     "source_identifiers": {
+      "away_team_id": "206323",
+      "cod_acta": "70695859",
       "competition_id": "33836088",
       "group_id": "33836090",
       "primary_id": "1000120",
@@ -117,7 +122,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2026-11-14",
     "start_datetime": "2026-11-14T18:48:00+01:00",
     "status": "scheduled",
@@ -136,16 +141,18 @@
     "provenance": {
       "date": "rfef_live",
       "identity": "rfef_baseline",
-      "secondary_candidate_time": "secondary",
-      "stadium": "cache",
+      "secondary_crosscheck": "secondary",
+      "stadium": "rfef_live",
+      "status": "rfef_live",
       "time": "rfef_live"
     },
     "round_name": null,
     "round_number": 13,
     "season": "2026/2027",
-    "secondary_candidate_time": "2026-11-21T18:45:00+01:00",
-    "source_game_id": null,
+    "secondary_candidate_time": null,
+    "source_game_id": "70695868",
     "source_identifiers": {
+      "cod_acta": "70695868",
       "competition_id": "33836088",
       "group_id": "33836090",
       "primary_id": "1000120",
@@ -158,7 +165,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2026-11-21",
     "start_datetime": "2026-11-21T18:45:00+01:00",
     "status": "scheduled",
@@ -177,16 +184,17 @@
     "provenance": {
       "date": "rfef_live",
       "identity": "rfef_baseline",
-      "secondary_candidate_time": "secondary",
-      "stadium": "cache",
+      "stadium": "known_europa_home_venue",
+      "status": "rfef_live",
       "time": "rfef_live"
     },
     "round_name": null,
     "round_number": 14,
     "season": "2026/2027",
-    "secondary_candidate_time": "2026-11-28T19:00:00+01:00",
-    "source_game_id": null,
+    "secondary_candidate_time": null,
+    "source_game_id": "70695879",
     "source_identifiers": {
+      "cod_acta": "70695879",
       "competition_id": "33836088",
       "group_id": "33836090",
       "primary_id": "1000120",
@@ -199,7 +207,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2026-11-28",
     "start_datetime": "2026-11-28T19:04:00+01:00",
     "status": "scheduled",
@@ -218,16 +226,18 @@
     "provenance": {
       "date": "rfef_live",
       "identity": "rfef_baseline",
-      "secondary_candidate_time": "secondary",
-      "stadium": "cache",
+      "secondary_crosscheck": "secondary",
+      "stadium": "rfef_live",
+      "status": "rfef_live",
       "time": "rfef_live"
     },
     "round_name": null,
     "round_number": 15,
     "season": "2026/2027",
-    "secondary_candidate_time": "2026-12-06T16:00:00+01:00",
-    "source_game_id": null,
+    "secondary_candidate_time": null,
+    "source_game_id": "70695888",
     "source_identifiers": {
+      "cod_acta": "70695888",
       "competition_id": "33836088",
       "group_id": "33836090",
       "primary_id": "1000120",
@@ -240,7 +250,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2026-12-06",
     "start_datetime": "2026-12-06T16:00:00+01:00",
     "status": "scheduled",
@@ -259,16 +269,18 @@
     "provenance": {
       "date": "rfef_live",
       "identity": "rfef_baseline",
-      "secondary_candidate_time": "secondary",
-      "stadium": "cache",
+      "secondary_crosscheck": "secondary",
+      "stadium": "rfef_live",
+      "status": "rfef_live",
       "time": "rfef_live"
     },
     "round_name": null,
     "round_number": 16,
     "season": "2026/2027",
-    "secondary_candidate_time": "2026-12-12T16:00:00+01:00",
-    "source_game_id": null,
+    "secondary_candidate_time": null,
+    "source_game_id": "70695901",
     "source_identifiers": {
+      "cod_acta": "70695901",
       "competition_id": "33836088",
       "group_id": "33836090",
       "primary_id": "1000120",
@@ -281,7 +293,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2026-12-12",
     "start_datetime": "2026-12-12T16:00:00+01:00",
     "status": "scheduled",
@@ -300,16 +312,17 @@
     "provenance": {
       "date": "rfef_live",
       "identity": "rfef_baseline",
-      "secondary_candidate_time": "secondary",
-      "stadium": "cache",
+      "stadium": "known_europa_home_venue",
+      "status": "rfef_live",
       "time": "rfef_live"
     },
     "round_name": null,
     "round_number": 17,
     "season": "2026/2027",
-    "secondary_candidate_time": "2026-12-20T18:00:00+01:00",
-    "source_game_id": null,
+    "secondary_candidate_time": null,
+    "source_game_id": "70695910",
     "source_identifiers": {
+      "cod_acta": "70695910",
       "competition_id": "33836088",
       "group_id": "33836090",
       "primary_id": "1000120",
@@ -322,9 +335,9 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2026-12-20",
-    "start_datetime": "2026-12-20T18:00:00+01:00",
+    "start_datetime": "2026-12-20T18:03:00+01:00",
     "status": "scheduled",
     "time_confirmed": true,
     "venue": "Nou Sardenya"
@@ -341,16 +354,18 @@
     "provenance": {
       "date": "rfef_live",
       "identity": "rfef_baseline",
-      "secondary_candidate_time": "secondary",
-      "stadium": "cache",
+      "secondary_crosscheck": "secondary",
+      "stadium": "rfef_live",
+      "status": "rfef_live",
       "time": "rfef_live"
     },
     "round_name": null,
     "round_number": 18,
     "season": "2026/2027",
-    "secondary_candidate_time": "2027-01-02T16:30:00+01:00",
-    "source_game_id": null,
+    "secondary_candidate_time": null,
+    "source_game_id": "70695924",
     "source_identifiers": {
+      "cod_acta": "70695924",
       "competition_id": "33836088",
       "group_id": "33836090",
       "primary_id": "1000120",
@@ -363,7 +378,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2027-01-02",
     "start_datetime": "2027-01-02T16:30:00+01:00",
     "status": "scheduled",
@@ -383,7 +398,8 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "secondary_candidate_time": "secondary",
-      "stadium": "cache"
+      "stadium": "known_europa_home_venue",
+      "status": "rfef_live"
     },
     "round_name": null,
     "round_number": 19,
@@ -403,7 +419,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2027-01-10",
     "start_datetime": null,
     "status": "scheduled",
@@ -424,7 +440,7 @@
       "identity": "rfef_baseline",
       "score": "cache",
       "secondary_crosscheck": "secondary",
-      "stadium": "cache",
+      "stadium": "known_europa_home_venue",
       "status": "cache",
       "time": "rfef_official_schedule"
     },
@@ -432,8 +448,9 @@
     "round_number": 1,
     "season": "2026/2027",
     "secondary_candidate_time": null,
-    "source_game_id": null,
+    "source_game_id": "70695751",
     "source_identifiers": {
+      "cod_acta": "70695751",
       "competition_id": "33836088",
       "group_id": "33836090",
       "official_schedule_url": "https://rfef.es/es/noticias/horarios-y-televisiones-de-la-jornada-1-de-primera-federacion-temporada-202627",
@@ -447,7 +464,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2026-08-30",
     "start_datetime": "2026-08-30T19:15:00+02:00",
     "status": "completed",
@@ -467,7 +484,8 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "secondary_candidate_time": "secondary",
-      "stadium": "cache"
+      "stadium": "rfef_live",
+      "status": "rfef_live"
     },
     "round_name": null,
     "round_number": 20,
@@ -487,7 +505,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2027-01-17",
     "start_datetime": null,
     "status": "scheduled",
@@ -507,7 +525,8 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "secondary_candidate_time": "secondary",
-      "stadium": "cache"
+      "stadium": "rfef_live",
+      "status": "rfef_live"
     },
     "round_name": null,
     "round_number": 21,
@@ -527,7 +546,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2027-01-24",
     "start_datetime": null,
     "status": "scheduled",
@@ -547,7 +566,8 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "secondary_candidate_time": "secondary",
-      "stadium": "cache"
+      "stadium": "known_europa_home_venue",
+      "status": "rfef_live"
     },
     "round_name": null,
     "round_number": 22,
@@ -555,6 +575,7 @@
     "secondary_candidate_time": "2027-01-31T17:00:00+01:00",
     "source_game_id": null,
     "source_identifiers": {
+      "away_team_id": "206522",
       "competition_id": "33836088",
       "group_id": "33836090",
       "primary_id": "1000120",
@@ -567,7 +588,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2027-01-31",
     "start_datetime": null,
     "status": "scheduled",
@@ -587,7 +608,8 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "secondary_candidate_time": "secondary",
-      "stadium": "cache"
+      "stadium": "rfef_live",
+      "status": "rfef_live"
     },
     "round_name": null,
     "round_number": 23,
@@ -607,7 +629,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2027-02-07",
     "start_datetime": null,
     "status": "scheduled",
@@ -627,7 +649,8 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "secondary_candidate_time": "secondary",
-      "stadium": "cache"
+      "stadium": "known_europa_home_venue",
+      "status": "rfef_live"
     },
     "round_name": null,
     "round_number": 24,
@@ -647,7 +670,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2027-02-14",
     "start_datetime": null,
     "status": "scheduled",
@@ -667,7 +690,8 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "secondary_candidate_time": "secondary",
-      "stadium": "cache"
+      "stadium": "rfef_live",
+      "status": "rfef_live"
     },
     "round_name": null,
     "round_number": 25,
@@ -677,6 +701,7 @@
     "source_identifiers": {
       "competition_id": "33836088",
       "group_id": "33836090",
+      "home_team_id": "206234",
       "primary_id": "1000120",
       "round": "25",
       "season_id": "22",
@@ -687,7 +712,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2027-02-21",
     "start_datetime": null,
     "status": "scheduled",
@@ -707,7 +732,8 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "secondary_candidate_time": "secondary",
-      "stadium": "cache"
+      "stadium": "known_europa_home_venue",
+      "status": "rfef_live"
     },
     "round_name": null,
     "round_number": 26,
@@ -727,7 +753,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2027-02-28",
     "start_datetime": null,
     "status": "scheduled",
@@ -747,7 +773,8 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "secondary_candidate_time": "secondary",
-      "stadium": "cache"
+      "stadium": "rfef_live",
+      "status": "rfef_live"
     },
     "round_name": null,
     "round_number": 27,
@@ -767,7 +794,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2027-03-07",
     "start_datetime": null,
     "status": "scheduled",
@@ -787,7 +814,8 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "secondary_candidate_time": "secondary",
-      "stadium": "cache"
+      "stadium": "known_europa_home_venue",
+      "status": "rfef_live"
     },
     "round_name": null,
     "round_number": 28,
@@ -807,7 +835,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2027-03-14",
     "start_datetime": null,
     "status": "scheduled",
@@ -827,7 +855,8 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "secondary_candidate_time": "secondary",
-      "stadium": "cache"
+      "stadium": "rfef_live",
+      "status": "rfef_live"
     },
     "round_name": null,
     "round_number": 29,
@@ -837,6 +866,7 @@
     "source_identifiers": {
       "competition_id": "33836088",
       "group_id": "33836090",
+      "home_team_id": "206323",
       "primary_id": "1000120",
       "round": "29",
       "season_id": "22",
@@ -847,7 +877,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2027-03-21",
     "start_datetime": null,
     "status": "scheduled",
@@ -868,7 +898,7 @@
       "identity": "rfef_baseline",
       "score": "cache",
       "secondary_crosscheck": "secondary",
-      "stadium": "cache",
+      "stadium": "rfef_live",
       "status": "cache",
       "time": "rfef_official_schedule"
     },
@@ -876,8 +906,9 @@
     "round_number": 2,
     "season": "2026/2027",
     "secondary_candidate_time": null,
-    "source_game_id": null,
+    "source_game_id": "70695757",
     "source_identifiers": {
+      "cod_acta": "70695757",
       "competition_id": "33836088",
       "group_id": "33836090",
       "official_schedule_url": "https://rfef.es/es/noticias/horarios-y-televisiones-de-la-jornada-2-de-primera-federacion-temporada-202627",
@@ -891,7 +922,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2026-09-06",
     "start_datetime": "2026-09-06T18:15:00+02:00",
     "status": "completed",
@@ -911,7 +942,8 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "secondary_candidate_time": "secondary",
-      "stadium": "cache"
+      "stadium": "known_europa_home_venue",
+      "status": "rfef_live"
     },
     "round_name": null,
     "round_number": 30,
@@ -931,7 +963,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2027-03-28",
     "start_datetime": null,
     "status": "scheduled",
@@ -951,7 +983,8 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "secondary_candidate_time": "secondary",
-      "stadium": "cache"
+      "stadium": "known_europa_home_venue",
+      "status": "rfef_live"
     },
     "round_name": null,
     "round_number": 31,
@@ -959,6 +992,7 @@
     "secondary_candidate_time": "2027-04-04T17:00:00+02:00",
     "source_game_id": null,
     "source_identifiers": {
+      "away_team_id": "00100",
       "competition_id": "33836088",
       "group_id": "33836090",
       "primary_id": "1000120",
@@ -971,7 +1005,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2027-04-04",
     "start_datetime": null,
     "status": "scheduled",
@@ -991,7 +1025,8 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "secondary_candidate_time": "secondary",
-      "stadium": "cache"
+      "stadium": "rfef_live",
+      "status": "rfef_live"
     },
     "round_name": null,
     "round_number": 32,
@@ -1011,7 +1046,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2027-04-11",
     "start_datetime": null,
     "status": "scheduled",
@@ -1031,7 +1066,8 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "secondary_candidate_time": "secondary",
-      "stadium": "cache"
+      "stadium": "rfef_live",
+      "status": "rfef_live"
     },
     "round_name": null,
     "round_number": 33,
@@ -1051,7 +1087,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2027-04-18",
     "start_datetime": null,
     "status": "scheduled",
@@ -1071,7 +1107,8 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "secondary_candidate_time": "secondary",
-      "stadium": "cache"
+      "stadium": "known_europa_home_venue",
+      "status": "rfef_live"
     },
     "round_name": null,
     "round_number": 34,
@@ -1091,7 +1128,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2027-04-25",
     "start_datetime": null,
     "status": "scheduled",
@@ -1111,7 +1148,8 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "secondary_candidate_time": "secondary",
-      "stadium": "cache"
+      "stadium": "rfef_live",
+      "status": "rfef_live"
     },
     "round_name": null,
     "round_number": 35,
@@ -1131,7 +1169,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2027-05-02",
     "start_datetime": null,
     "status": "scheduled",
@@ -1151,7 +1189,8 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "secondary_candidate_time": "secondary",
-      "stadium": "cache"
+      "stadium": "known_europa_home_venue",
+      "status": "rfef_live"
     },
     "round_name": null,
     "round_number": 36,
@@ -1171,7 +1210,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2027-05-09",
     "start_datetime": null,
     "status": "scheduled",
@@ -1191,7 +1230,8 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "secondary_candidate_time": "secondary",
-      "stadium": "cache"
+      "stadium": "rfef_live",
+      "status": "rfef_live"
     },
     "round_name": null,
     "round_number": 37,
@@ -1211,7 +1251,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2027-05-16",
     "start_datetime": null,
     "status": "scheduled",
@@ -1231,7 +1271,8 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "secondary_candidate_time": "secondary",
-      "stadium": "cache"
+      "stadium": "known_europa_home_venue",
+      "status": "rfef_live"
     },
     "round_name": null,
     "round_number": 38,
@@ -1251,7 +1292,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2027-05-23",
     "start_datetime": null,
     "status": "scheduled",
@@ -1272,7 +1313,7 @@
       "identity": "rfef_baseline",
       "score": "cache",
       "secondary_crosscheck": "secondary",
-      "stadium": "cache",
+      "stadium": "known_europa_home_venue",
       "status": "cache",
       "time": "rfef_official_schedule"
     },
@@ -1280,8 +1321,9 @@
     "round_number": 3,
     "season": "2026/2027",
     "secondary_candidate_time": null,
-    "source_game_id": null,
+    "source_game_id": "70695770",
     "source_identifiers": {
+      "cod_acta": "70695770",
       "competition_id": "33836088",
       "group_id": "33836090",
       "official_schedule_url": "https://rfef.es/es/noticias/horarios-y-televisiones-de-la-jornada-3-de-primera-federacion-temporada-202627",
@@ -1295,7 +1337,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2026-09-12",
     "start_datetime": "2026-09-12T16:30:00+02:00",
     "status": "completed",
@@ -1316,7 +1358,7 @@
       "identity": "rfef_baseline",
       "score": "cache",
       "secondary_crosscheck": "secondary",
-      "stadium": "cache",
+      "stadium": "rfef_live",
       "status": "cache",
       "time": "rfef_official_schedule"
     },
@@ -1324,10 +1366,12 @@
     "round_number": 4,
     "season": "2026/2027",
     "secondary_candidate_time": null,
-    "source_game_id": null,
+    "source_game_id": "70695783",
     "source_identifiers": {
+      "cod_acta": "70695783",
       "competition_id": "33836088",
       "group_id": "33836090",
+      "home_team_id": "206522",
       "official_schedule_url": "https://rfef.es/es/noticias/horarios-y-televisiones-de-la-jornada-4-de-primera-federacion-temporada-202627",
       "primary_id": "1000120",
       "round": "4",
@@ -1339,7 +1383,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2026-09-19",
     "start_datetime": "2026-09-19T16:30:00+02:00",
     "status": "completed",
@@ -1360,7 +1404,7 @@
       "identity": "rfef_baseline",
       "score": "cache",
       "secondary_crosscheck": "secondary",
-      "stadium": "cache",
+      "stadium": "known_europa_home_venue",
       "status": "cache",
       "time": "rfef_official_schedule"
     },
@@ -1368,8 +1412,9 @@
     "round_number": 5,
     "season": "2026/2027",
     "secondary_candidate_time": null,
-    "source_game_id": null,
+    "source_game_id": "70695791",
     "source_identifiers": {
+      "cod_acta": "70695791",
       "competition_id": "33836088",
       "group_id": "33836090",
       "official_schedule_url": "https://rfef.es/es/noticias/horarios-y-televisiones-de-la-jornada-5-de-primera-federacion-temporada-202627",
@@ -1383,7 +1428,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2026-09-27",
     "start_datetime": "2026-09-27T16:00:00+02:00",
     "status": "completed",
@@ -1404,7 +1449,7 @@
       "identity": "rfef_baseline",
       "score": "cache",
       "secondary_crosscheck": "secondary",
-      "stadium": "cache",
+      "stadium": "rfef_live",
       "status": "cache",
       "time": "rfef_official_schedule"
     },
@@ -1412,10 +1457,12 @@
     "round_number": 6,
     "season": "2026/2027",
     "secondary_candidate_time": null,
-    "source_game_id": null,
+    "source_game_id": "70695801",
     "source_identifiers": {
+      "cod_acta": "70695801",
       "competition_id": "33836088",
       "group_id": "33836090",
+      "home_team_id": "00100",
       "official_schedule_url": "https://rfef.es/es/noticias/horarios-y-televisiones-de-la-jornada-6-de-primera-federacion-temporada-202627",
       "primary_id": "1000120",
       "round": "6",
@@ -1427,7 +1474,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2026-10-04",
     "start_datetime": "2026-10-04T14:15:00+02:00",
     "status": "completed",
@@ -1447,15 +1494,17 @@
       "date": "rfef_official_schedule",
       "identity": "rfef_baseline",
       "secondary_crosscheck": "secondary",
-      "stadium": "cache",
+      "stadium": "known_europa_home_venue",
+      "status": "rfef_live",
       "time": "rfef_official_schedule"
     },
     "round_name": null,
     "round_number": 7,
     "season": "2026/2027",
     "secondary_candidate_time": null,
-    "source_game_id": null,
+    "source_game_id": "70695810",
     "source_identifiers": {
+      "cod_acta": "70695810",
       "competition_id": "33836088",
       "group_id": "33836090",
       "official_schedule_url": "https://rfef.es/es/noticias/horarios-y-televisiones-de-la-jornada-7-de-primera-federacion-temporada-202627",
@@ -1469,7 +1518,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2026-10-11",
     "start_datetime": "2026-10-11T18:15:00+02:00",
     "status": "scheduled",
@@ -1489,17 +1538,18 @@
       "date": "rfef_live",
       "identity": "rfef_baseline",
       "score": "cache",
-      "secondary_candidate_time": "secondary",
-      "stadium": "cache",
+      "secondary_crosscheck": "secondary",
+      "stadium": "rfef_live",
       "status": "cache",
       "time": "rfef_live"
     },
     "round_name": null,
     "round_number": 8,
     "season": "2026/2027",
-    "secondary_candidate_time": "2026-10-16T19:00:00+02:00",
-    "source_game_id": null,
+    "secondary_candidate_time": null,
+    "source_game_id": "70695820",
     "source_identifiers": {
+      "cod_acta": "70695820",
       "competition_id": "33836088",
       "group_id": "33836090",
       "primary_id": "1000120",
@@ -1512,7 +1562,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2026-10-16",
     "start_datetime": "2026-10-16T19:00:00+02:00",
     "status": "completed",
@@ -1531,16 +1581,18 @@
     "provenance": {
       "date": "rfef_live",
       "identity": "rfef_baseline",
-      "secondary_candidate_time": "secondary",
-      "stadium": "cache",
+      "stadium": "known_europa_home_venue",
+      "status": "rfef_live",
       "time": "rfef_live"
     },
     "round_name": null,
     "round_number": 9,
     "season": "2026/2027",
-    "secondary_candidate_time": "2026-10-23T21:15:00+02:00",
-    "source_game_id": null,
+    "secondary_candidate_time": null,
+    "source_game_id": "70695830",
     "source_identifiers": {
+      "away_team_id": "206234",
+      "cod_acta": "70695830",
       "competition_id": "33836088",
       "group_id": "33836090",
       "primary_id": "1000120",
@@ -1553,7 +1605,7 @@
       "secondary_tournament_id": "8Qy7Nsg0",
       "team_id": "206320"
     },
-    "source_url": "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf",
+    "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2026-10-23",
     "start_datetime": "2026-10-23T21:18:00+02:00",
     "status": "scheduled",
