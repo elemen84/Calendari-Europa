@@ -397,14 +397,15 @@
     "provenance": {
       "date": "rfef_live",
       "identity": "rfef_baseline",
-      "secondary_candidate_time": "secondary",
+      "secondary_crosscheck": "secondary",
       "stadium": "known_europa_home_venue",
-      "status": "rfef_live"
+      "status": "rfef_live",
+      "time": "rfef_live"
     },
     "round_name": null,
     "round_number": 19,
     "season": "2026/2027",
-    "secondary_candidate_time": "2027-01-10T17:00:00+01:00",
+    "secondary_candidate_time": null,
     "source_game_id": null,
     "source_identifiers": {
       "competition_id": "33836088",
@@ -421,9 +422,9 @@
     },
     "source_url": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada",
     "start_date": "2027-01-10",
-    "start_datetime": null,
+    "start_datetime": "2027-01-10T16:00:00+01:00",
     "status": "scheduled",
-    "time_confirmed": false,
+    "time_confirmed": true,
     "venue": "Nou Sardenya"
   },
   {
